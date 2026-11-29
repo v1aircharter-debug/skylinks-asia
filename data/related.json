@@ -131,7 +131,7 @@
     "empty-leg-flights-explained.html",
     "empty-leg-flights-singapore-price-guide.html",
     "empty-leg-flights-dubai-europe.html",
-    "empty-legs.html"
+    "empty-leg-flights-japan-korea.html"
    ]
   },
   "empty-leg-flights-dubai-europe.html": {
@@ -147,7 +147,7 @@
     "empty-leg-flights-singapore-price-guide.html",
     "empty-leg-flights-dubai-europe.html",
     "dubai-europe-empty-legs-december-availability.html",
-    "empty-legs.html",
+    "empty-leg-flights-japan-korea.html",
     "blog-2.html"
    ]
   },
@@ -156,7 +156,7 @@
     "empty-leg-flights-dubai-europe.html",
     "dubai-europe-empty-legs-december-availability.html",
     "empty-leg-middle-east-guide.html",
-    "empty-legs.html"
+    "empty-leg-flights-japan-korea.html"
    ]
   },
   "empty-leg-middle-east-guide.html": {
@@ -508,6 +508,13 @@
     "private-jet-charter.html",
     "gulf-india-turkey-business-aviation.html",
     "private-jet-charter-pakistan.html"
+   ]
+  },
+  "empty-leg-flights-japan-korea.html": {
+   "links": [
+    "empty-leg-flights-singapore-price-guide.html",
+    "midsize-jet-charter-learjet-45xr-hawker-400xp.html",
+    "how-to-vet-a-charter-broker.html"
    ]
   }
  }
