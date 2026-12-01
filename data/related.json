@@ -49,7 +49,7 @@
    "links": [
     "how-to-vet-a-charter-broker.html",
     "how-much-does-charter-cost.html",
-    "private-jet-charter-asia-complete-guide.html",
+    "corporate-travel-charter-guide.html",
     "private-jet-charter.html"
    ]
   },
@@ -179,7 +179,7 @@
    "links": [
     "international-medical-evacuation-guide.html",
     "hajj-umrah-charter-guide.html",
-    "gaca-approvals-hajj-charter-guide.html",
+    "corporate-travel-charter-guide.html",
     "group-corporate.html"
    ]
   },
@@ -230,7 +230,7 @@
    "links": [
     "how-much-does-charter-cost.html",
     "private-jet-charter-asia-complete-guide.html",
-    "private-jet-charter-pakistan.html",
+    "corporate-travel-charter-guide.html",
     "private-jet-charter.html"
    ]
   },
@@ -515,6 +515,13 @@
     "empty-leg-flights-singapore-price-guide.html",
     "midsize-jet-charter-learjet-45xr-hawker-400xp.html",
     "how-to-vet-a-charter-broker.html"
+   ]
+  },
+  "corporate-travel-charter-guide.html": {
+   "links": [
+    "private-jet-charter-asia-complete-guide.html",
+    "private-jet-charter-pakistan.html",
+    "gulf-india-turkey-business-aviation.html"
    ]
   }
  }
