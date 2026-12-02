@@ -1814,5 +1814,53 @@
  "BTH": {
   "city": "Batam",
   "country": "Indonesia"
+ },
+ "HUEN": {
+  "city": "Entebbe",
+  "country": "Uganda"
+ },
+ "EBB": {
+  "city": "Entebbe",
+  "country": "Uganda"
+ },
+ "LIMF": {
+  "city": "Turin",
+  "country": "Italy"
+ },
+ "TRN": {
+  "city": "Turin",
+  "country": "Italy"
+ },
+ "LOWL": {
+  "city": "Linz",
+  "country": "Austria"
+ },
+ "LNZ": {
+  "city": "Linz",
+  "country": "Austria"
+ },
+ "VTBU": {
+  "city": "Pattaya",
+  "country": "Thailand"
+ },
+ "UTP": {
+  "city": "Pattaya",
+  "country": "Thailand"
+ },
+ "ZGSD": {
+  "city": "Zhuhai",
+  "country": "China"
+ },
+ "ZUH": {
+  "city": "Zhuhai",
+  "country": "China"
+ },
+ "VCRI": {
+  "city": "Hambantota",
+  "country": "Sri Lanka"
+ },
+ "HRI": {
+  "city": "Hambantota",
+  "country": "Sri Lanka"
  }
 }
