@@ -1862,5 +1862,53 @@
  "HRI": {
   "city": "Hambantota",
   "country": "Sri Lanka"
+ },
+ "WBGS": {
+  "city": "Sibu",
+  "country": "Malaysia"
+ },
+ "SBW": {
+  "city": "Sibu",
+  "country": "Malaysia"
+ },
+ "LIMG": {
+  "city": "Albenga",
+  "country": "Italy"
+ },
+ "ALL": {
+  "city": "Albenga",
+  "country": "Italy"
+ },
+ "LFTW": {
+  "city": "Nimes",
+  "country": "France"
+ },
+ "FNI": {
+  "city": "Nimes",
+  "country": "France"
+ },
+ "DBBB": {
+  "city": "Cotonou",
+  "country": "Benin"
+ },
+ "COO": {
+  "city": "Cotonou",
+  "country": "Benin"
+ },
+ "FAPP": {
+  "city": "Polokwane",
+  "country": "South Africa"
+ },
+ "PTG": {
+  "city": "Polokwane",
+  "country": "South Africa"
+ },
+ "VOCL": {
+  "city": "Kozhikode",
+  "country": "India"
+ },
+ "CCJ": {
+  "city": "Kozhikode",
+  "country": "India"
  }
 }
