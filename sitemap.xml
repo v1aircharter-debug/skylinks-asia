@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/empty-leg-flights-explained.html</loc>
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -286,7 +286,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/private-jet-fleet.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -350,7 +350,7 @@
   <!-- PRIVATE JETS (SUBFOLDER — MIDSIZE JET FLEET) -->
   <url>
     <loc>https://www.skylinks.asia/private-jets/midsize-jets.html</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -394,7 +394,7 @@
   <!-- PRIVATE JETS (SUBFOLDER — HEAVY JET FLEET) -->
   <url>
     <loc>https://www.skylinks.asia/private-jets/heavy-jets.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -413,6 +413,12 @@
   <url>
     <loc>https://www.skylinks.asia/private-jets/falcon-7x.html</loc>
     <lastmod>2026-10-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.skylinks.asia/private-jets/global-6000.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
