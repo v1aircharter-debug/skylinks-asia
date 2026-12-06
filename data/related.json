@@ -48,7 +48,7 @@
   "business-aviation-safety-ratings.html": {
    "links": [
     "how-to-vet-a-charter-broker.html",
-    "how-much-does-charter-cost.html",
+    "charter-broker-vs-aoc-holder-safety.html",
     "corporate-travel-charter-guide.html",
     "private-jet-charter.html"
    ]
@@ -226,7 +226,7 @@
   },
   "how-to-vet-a-charter-broker.html": {
    "links": [
-    "how-much-does-charter-cost.html",
+    "charter-broker-vs-aoc-holder-safety.html",
     "private-jet-charter-asia-complete-guide.html",
     "corporate-travel-charter-guide.html",
     "private-jet-charter.html"
@@ -520,7 +520,8 @@
    "links": [
     "private-jet-charter-asia-complete-guide.html",
     "private-jet-charter-pakistan.html",
-    "gulf-india-turkey-business-aviation.html"
+    "gulf-india-turkey-business-aviation.html",
+    "charter-broker-vs-aoc-holder-safety.html"
    ]
   },
   "empty-leg-flights-hong-kong-price-guide.html": {
@@ -528,6 +529,13 @@
     "empty-leg-asia-guide.html",
     "shanghai-hong-kong-empty-legs.html",
     "empty-leg-flights-dubai-europe.html"
+   ]
+  },
+  "charter-broker-vs-aoc-holder-safety.html": {
+   "links": [
+    "how-to-vet-a-charter-broker.html",
+    "how-air-charter-brokerage-works.html",
+    "war-risk-insurance-charter-operations.html"
    ]
   }
  }

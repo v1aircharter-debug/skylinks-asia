@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -22,13 +22,13 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/blog.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.skylinks.asia/blog-2.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/jeddah-empty-legs.html</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -286,7 +286,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/private-jet-fleet.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -394,7 +394,7 @@
   <!-- PRIVATE JETS (SUBFOLDER — HEAVY JET FLEET) -->
   <url>
     <loc>https://www.skylinks.asia/private-jets/heavy-jets.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -436,7 +436,13 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/private-jets/legacy-600.html</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.skylinks.asia/private-jets/legacy-650.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -577,6 +583,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.skylinks.asia/charter-broker-vs-aoc-holder-safety.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.skylinks.asia/empty-leg-flights-hong-kong-price-guide.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -590,7 +602,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/empty-leg-flights-japan-korea.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -668,7 +680,7 @@
   </url>
   <url>
     <loc>https://www.skylinks.asia/empty-leg-asia-guide.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
