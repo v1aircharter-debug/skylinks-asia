@@ -1910,5 +1910,13 @@
  "CCJ": {
   "city": "Kozhikode",
   "country": "India"
+ },
+ "LOWS": {
+  "city": "Salzburg",
+  "country": "Austria"
+ },
+ "SZG": {
+  "city": "Salzburg",
+  "country": "Austria"
  }
 }
