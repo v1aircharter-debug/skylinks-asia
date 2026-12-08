@@ -187,7 +187,8 @@
     "how-to-vet-a-charter-broker.html",
     "how-much-does-charter-cost.html",
     "private-jet-charter.html",
-    "private-jet-contact.html"
+    "private-jet-contact.html",
+    "private-jet-charter-turkey.html"
    ]
   },
   "hajj-umrah-charter-guide.html": {
@@ -295,7 +296,8 @@
     "gulf-india-turkey-business-aviation.html",
     "business-aviation-safety-ratings.html",
     "private-jet-charter.html",
-    "private-jet-contact.html"
+    "private-jet-contact.html",
+    "private-jet-charter-turkey.html"
    ]
   },
   "private-jet-charter-pakistan.html": {
@@ -304,7 +306,8 @@
     "business-aviation-safety-ratings.html",
     "how-to-vet-a-charter-broker.html",
     "private-jet-charter.html",
-    "private-jet-contact.html"
+    "private-jet-contact.html",
+    "private-jet-charter-turkey.html"
    ]
   },
   "private-jets/challenger-605.html": {
@@ -536,6 +539,14 @@
     "how-to-vet-a-charter-broker.html",
     "how-air-charter-brokerage-works.html",
     "war-risk-insurance-charter-operations.html"
+   ]
+  },
+  "private-jet-charter-turkey.html": {
+   "links": [
+    "gulf-india-turkey-business-aviation.html",
+    "private-jet-charter-asia-complete-guide.html",
+    "how-much-does-charter-cost.html",
+    "empty-leg-flights-dubai-europe.html"
    ]
   }
  }

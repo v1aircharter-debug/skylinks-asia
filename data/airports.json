@@ -1918,5 +1918,69 @@
  "SZG": {
   "city": "Salzburg",
   "country": "Austria"
+ },
+ "ZSNJ": {
+  "city": "Nanjing",
+  "country": "China"
+ },
+ "NKG": {
+  "city": "Nanjing",
+  "country": "China"
+ },
+ "LIPR": {
+  "city": "Rimini",
+  "country": "Italy"
+ },
+ "RMI": {
+  "city": "Rimini",
+  "country": "Italy"
+ },
+ "EPRZ": {
+  "city": "Rzeszow",
+  "country": "Poland"
+ },
+ "RZE": {
+  "city": "Rzeszow",
+  "country": "Poland"
+ },
+ "HBBA": {
+  "city": "Bujumbura",
+  "country": "Burundi"
+ },
+ "BJM": {
+  "city": "Bujumbura",
+  "country": "Burundi"
+ },
+ "LTAN": {
+  "city": "Konya",
+  "country": "Turkey"
+ },
+ "KYA": {
+  "city": "Konya",
+  "country": "Turkey"
+ },
+ "LEMG": {
+  "city": "Malaga",
+  "country": "Spain"
+ },
+ "AGP": {
+  "city": "Malaga",
+  "country": "Spain"
+ },
+ "LDZA": {
+  "city": "Zagreb",
+  "country": "Croatia"
+ },
+ "ZAG": {
+  "city": "Zagreb",
+  "country": "Croatia"
+ },
+ "MYNN": {
+  "city": "Nassau",
+  "country": "Bahamas"
+ },
+ "NAS": {
+  "city": "Nassau",
+  "country": "Bahamas"
  }
 }

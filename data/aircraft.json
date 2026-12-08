@@ -504,6 +504,10 @@
   "LEARJET 60XR": {
    "category": "Midsize",
    "seats": 8
+  },
+  "NEXTANT 400XTI": {
+   "category": "Light",
+   "seats": 7
   }
  }
 }
