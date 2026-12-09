@@ -1982,5 +1982,13 @@
  "NAS": {
   "city": "Nassau",
   "country": "Bahamas"
+ },
+ "VTCC": {
+  "city": "Chiang Mai",
+  "country": "Thailand"
+ },
+ "CNX": {
+  "city": "Chiang Mai",
+  "country": "Thailand"
  }
 }
