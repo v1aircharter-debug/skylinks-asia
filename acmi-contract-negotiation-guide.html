@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACMI Contract Negotiation: A 2027 Guide for Airlines</title>
+  <meta name="description" content="What to negotiate in an ACMI wet lease for 2027: block-hour rate, minimum guaranteed hours, deposits, excluded costs, substitution, insurance and approvals.">
+  <meta name="keywords" content="ACMI contract negotiation, wet lease agreement terms, minimum guaranteed hours, ACMI block hour rate, ACMI deposit, wet lease insurance, ACMI substitution clause">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.skylinks.asia/acmi-contract-negotiation-guide.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+  <meta name="geo.region" content="PK">
+  <meta name="geo.placename" content="Islamabad">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ACMI Contract Negotiation: A 2027 Guide for Airlines">
+  <meta property="og:description" content="The terms that decide what an ACMI wet lease really costs: block-hour rate, minimum guaranteed hours, deposits, excluded costs, substitution, insurance and approvals.">
+  <meta property="og:url" content="https://www.skylinks.asia/acmi-contract-negotiation-guide.html">
+  <meta property="og:site_name" content="Skylinks Asia Aviation">
+  <meta property="og:image" content="https://www.skylinks.asia/hero-images/a330-300-hero.webp">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ACMI Contract Negotiation: A 2027 Guide for Airlines">
+  <meta name="twitter:description" content="The terms that decide what an ACMI wet lease really costs: block-hour rate, minimum guaranteed hours, deposits, excluded costs, substitution, insurance and approvals.">
+  <meta name="twitter:image" content="https://www.skylinks.asia/hero-images/a330-300-hero.webp">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          navy: { 950:'#0a0f1a', 900:'#0f172a', 800:'#1e293b', 700:'#334155' },
+          teal: { 500:'#14b8a6', 600:'#0d9488', 700:'#0f766e', 400:'#2dd4bf', 300:'#5eead4' },
+          gold: { 500:'#C8B283', 600:'#B09668', 400:'#D9C89F' }
+        },
+        fontFamily: { sans:['Inter','sans-serif'], display:['Playfair Display','serif'] }
+      }}
+    }
+  </script>
+  <style>
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #0a0f1a; }
+    ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #14b8a6; }
+    html { scroll-behavior: smooth; }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+    @keyframes bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+    .gradient-text { background: linear-gradient(135deg, #14b8a6, #5eead4, #14b8a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .gold-gradient-text { background: linear-gradient(135deg, #D9C89F, #FFFFFF, #C8B283); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-bg { background: linear-gradient(135deg, rgba(10,15,26,0.8) 0%, rgba(10,15,26,0.5) 50%, rgba(10,15,26,0.8) 100%); }
+    .card-hover { transition: all 0.5s cubic-bezier(0.4,0,0.2,1); }
+    .card-hover:hover { border-color: rgba(20,184,166,0.3); transform: translateY(-4px); }
+    .teal-glow { box-shadow: 0 0 20px rgba(20,184,166,0.15); }
+    .gold-glow { box-shadow: 0 0 20px rgba(200,178,131,0.15); }
+    .aircraft-img, .blog-img { transition: transform 0.7s cubic-bezier(0.4,0,0.2,1); }
+    .group:hover .aircraft-img, .group:hover .blog-img { transform: scale(1.05); }
+    #mobile-menu { transition: transform 0.3s ease-in-out; }
+    .font-display { font-family: 'Playfair Display', serif; }
+    .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.3s ease; }
+    .faq-item.open .faq-answer { max-height: 600px; padding-top: 16px; padding-bottom: 16px; }
+    .faq-item .faq-chevron { transition: transform 0.3s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s; }
+    .dropdown:hover .dropdown-menu, .dropdown:focus-within .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+    input[type="date"] { color-scheme: dark; }
+    .hero-img-blur { filter: none !important; opacity: 0.8 !important; }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4KQLDXBT24"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4KQLDXBT24');
+  </script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "ACMI Contract Negotiation: A 2027 Guide for Airlines",
+      "description": "What to negotiate in an ACMI wet lease for 2027: block-hour rate, minimum guaranteed hours, deposits, excluded costs, substitution, insurance and approvals.",
+      "image": "https://www.skylinks.asia/hero-images/a330-300-hero.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "Skylinks Asia Aviation"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Skylinks Asia Aviation",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.skylinks.asia/favicon.svg"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": "https://www.skylinks.asia/acmi-contract-negotiation-guide.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the most important term in an ACMI contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The minimum guaranteed hours (MGH), together with the block-hour rate. The MGH sets the least the airline pays each month whether it flies those hours or not, so a low rate with a high MGH can cost more than a higher rate with a lower one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are block hours measured in an ACMI lease?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually from chocks off at departure to chocks on at arrival, often counted to the minute. The contract should say whose record counts, normally the technical log, and how hours are reported each month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much deposit does an ACMI lessor ask for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Commonly about one month of the minimum guaranteed amount, paid before the first flight and returned or offset at the end. Some lessors also ask for each month to be paid in advance. Both points can be negotiated, especially in a softer market."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What costs are not included in the ACMI rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fuel and oil; landing, navigation and handling charges; passenger and cargo handling; airport and passenger taxes; parking, de-icing and other ramp services; and often crew hotels and transport away from base. These can exceed the ACMI rate itself, so cost them before comparing offers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who has operational control in an ACMI wet lease?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lessor. The aircraft flies on the lessor\u2019s air operator certificate, and the lessor dispatches the flights, rosters the crew and carries the safety responsibility. The lessee keeps the commercial side: its flight numbers, schedule and tickets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the leased aircraft goes technical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The contract should say how fast the lessor must provide a replacement, who pays for passenger care and rebooking if it does not, and whether hours lost to the lessor\u2019s technical problems count towards the minimum. Agree these points in writing before the season."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can minimum guaranteed hours be reduced or carried over?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, if you ask early. Common options are a lower MGH in shoulder months, carrying unused hours into the next month, or averaging the MGH over the whole term instead of month by month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What insurance should an ACMI contract cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lessor normally carries hull all risks, hull war risks and third-party and passenger liability for the aircraft. The contract should state the limits, name the lessee as an additional insured and include a waiver of subrogation in its favour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What approvals are needed before a wet-leased aircraft can fly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lessee\u2019s civil aviation authority usually has to approve the lease, and destination states may require a foreign operator permit for the lessor. In the EU, a wet lease of an aircraft registered outside the EU is approved for up to seven months, renewable once. Allow several weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who do I pay when Skylinks Asia sources an ACMI lease?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You pay the lessor directly, under its contract. Skylinks Asia is a broker and never takes or holds client payments. Deposits and refunds follow the lessor\u2019s terms, and our broker fee is agreed upfront and shown on the quote."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.skylinks.asia/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aviation Insights",
+          "item": "https://www.skylinks.asia/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ACMI Contract Negotiation",
+          "item": "https://www.skylinks.asia/acmi-contract-negotiation-guide.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-navy-950 text-gray-300 overflow-x-hidden">
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-navy-950/80 backdrop-blur-md border-b border-navy-800">
+    <div class="hidden md:block bg-navy-900 border-b border-navy-800 text-xs text-gray-400">
+      <div class="container mx-auto px-6 py-2 flex justify-end items-center space-x-6">
+        <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
+          <iconify-icon icon="lucide:message-circle" class="text-teal-500"></iconify-icon>
+          <span>WhatsApp: +92 320 5487700</span>
+        </a>
+        <a href="mailto:charter@skylinks.asia" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
+          <iconify-icon icon="lucide:mail" class="text-teal-500"></iconify-icon>
+          <span>charter@skylinks.asia</span>
+        </a>
+      </div>
+    </div>
+    <nav class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
+          <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
+          <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center space-x-8">
+        <li><a href="index.html#services" class="hover:text-teal-500 transition-colors text-sm">Services</a></li>
+        <li><a href="fleet.html" class="text-teal-500 font-semibold text-sm">Fleet</a></li>
+        <li><a href="index.html#how-it-works" class="hover:text-teal-500 transition-colors text-sm">How It Works</a></li>
+        <li><a href="about.html" class="hover:text-teal-500 transition-colors text-sm">About</a></li>
+        <li><a href="index.html#faq" class="hover:text-teal-500 transition-colors text-sm">FAQ</a></li>
+        <li class="relative dropdown">
+          <button class="text-[#C8B283] hover:text-[#D9C89F] transition-colors text-sm flex items-center gap-1">
+            Private Jets
+            <iconify-icon icon="lucide:chevron-down" class="text-xs mt-0.5"></iconify-icon>
+          </button>
+          <div class="dropdown-menu absolute left-1/2 -translate-x-1/2 mt-2 w-64 bg-black border border-[#C8B283]/40 shadow-2xl py-2 z-50">
+            <div class="absolute -top-px left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#C8B283] to-transparent"></div>
+            <a href="private-jet-charter.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:plane-tilt-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Charter
+            </a>
+            <a href="empty-legs.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:currency-circle-dollar-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Empty Leg Flights
+            </a>
+            <a href="private-jet-fleet.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:airplane-takeoff-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Fleet
+            </a>
+            <a href="private-jet-quote.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:file-text-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Quote
+            </a>
+            <div class="mt-2 pt-2 border-t border-[#C8B283]/20 px-4">
+              <span class="text-[10px] font-semibold tracking-[0.2em] uppercase text-teal-500">Regional Empty Legs</span>
+              <a href="empty-legs-middle-east.html" class="block py-1 text-sm text-gray-400 hover:text-teal-500 transition-colors">Empty Legs Middle East</a>
+              <a href="empty-legs-asia.html" class="block py-1 text-sm text-gray-400 hover:text-teal-500 transition-colors">Empty Legs Asia</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="contact.html#contact-form" class="bg-teal-500 hover:bg-teal-600 text-white px-5 py-2 rounded-lg font-semibold transition-colors text-sm">Get a Quote</a></li>
+      </ul>
+      <button id="menu-toggle" class="lg:hidden text-white text-2xl z-[70]" aria-label="Open mobile menu">
+        <iconify-icon icon="lucide:menu" class="text-2xl"></iconify-icon>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="lg:hidden fixed top-[68px] left-0 w-full h-screen bg-navy-900 transform translate-x-full z-[60] overflow-y-auto pb-10">
+      <ul class="flex flex-col items-center justify-center h-full space-y-6 text-xl">
+        <li><a href="index.html#services" class="hover:text-teal-500 mobile-link">Services</a></li>
+        <li><a href="fleet.html" class="text-teal-500 font-semibold mobile-link">Fleet</a></li>
+        <li><a href="index.html#how-it-works" class="hover:text-teal-500 mobile-link">How It Works</a></li>
+        <li><a href="about.html" class="hover:text-teal-500 mobile-link">About</a></li>
+        <li><a href="index.html#faq" class="hover:text-teal-500 mobile-link">FAQ</a></li>
+        <li class="w-full text-center mt-4">
+          <span class="text-xs font-semibold tracking-[0.3em] uppercase text-[#C8B283]/70">Private Jets</span>
+          <div class="flex flex-col space-y-4 mt-4">
+            <a href="private-jet-charter.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Charter</a>
+            <a href="empty-legs.html" class="hover:text-[#C8B283] text-lg mobile-link">Empty Leg Flights</a>
+            <a href="private-jet-fleet.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Fleet</a>
+            <a href="private-jet-quote.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Quote</a>
+          </div>
+          <div class="flex flex-col space-y-3 mt-6">
+            <span class="text-xs font-semibold tracking-[0.3em] uppercase text-teal-500">Regional Empty Legs</span>
+            <a href="empty-legs-middle-east.html" class="hover:text-teal-500 text-base mobile-link">Empty Legs Middle East</a>
+            <a href="empty-legs-asia.html" class="hover:text-teal-500 text-base mobile-link">Empty Legs Asia</a>
+          </div>
+        </li>
+        <li><a href="contact.html#contact-form" class="bg-teal-500 text-white px-8 py-4 w-full text-center sm:w-auto mobile-link">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="relative pt-32 pb-20 md:pt-40 md:pb-24 overflow-hidden">
+    <img src="hero-images/a330-300-hero.webp" alt="Widebody airliner taking off at dusk" class="absolute inset-0 w-full h-full object-cover hero-img-blur" loading="eager">
+    <div class="absolute inset-0 hero-bg"></div>
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="max-w-4xl mx-auto">
+        <nav class="text-sm text-gray-400 mb-6" aria-label="Breadcrumb">
+          <a href="index.html" class="hover:text-teal-500 transition-colors">Home</a>
+          <span class="mx-2 text-gray-600">/</span>
+          <a href="blog.html" class="hover:text-teal-500 transition-colors">Blog</a>
+          <span class="mx-2 text-gray-600">/</span>
+          <span class="text-gray-300">ACMI Contract Negotiation</span>
+        </nav>
+        <span class="inline-block text-[#C8B283] text-xs font-semibold tracking-[0.2em] uppercase mb-4 border border-[#C8B283]/30 px-3 py-1">ACMI &amp; Wet Lease</span>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl text-white font-display font-bold leading-tight mb-6">ACMI Contract Negotiation: A 2027 Guide for Airlines</h1>
+        <div class="flex flex-wrap items-center gap-4 text-sm text-gray-400">
+          <span>Published December 10, 2026</span>
+          <span class="text-gray-600">&middot;</span>
+          <span>8 min read</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <article class="py-16 md:py-20">
+    <div class="container mx-auto px-6">
+      <div class="max-w-3xl mx-auto">
+
+        <div class="tl-dr bg-navy-900 border-l-4 border-[#C8B283] rounded-r-lg p-6 md:p-8 mb-12">
+          <p class="text-xs font-semibold tracking-[0.2em] uppercase text-[#C8B283] mb-3">TL;DR</p>
+          <p class="text-lg text-gray-200 leading-relaxed"><strong>An ACMI wet lease is priced per block hour, but the real cost is set by the terms around the rate.</strong> The minimum guaranteed hours decide what you pay in a slow month, the deposit is commonly about one month of that minimum, and fuel, airport charges and handling sit outside the rate. Before signing, agree how block hours are measured, who pays to position the aircraft, how fast the lessor replaces an aircraft that goes technical, the insurance limits and the approval timeline. In 2027 the narrowbody market is softer than in 2025, which gives airlines room to negotiate.</p>
+        </div>
+
+        <div class="prose prose-lg max-w-none text-gray-300 leading-relaxed">
+          <p class="text-xl text-gray-200 mb-8">Two ACMI offers at the same block-hour rate can differ by hundreds of thousands of dollars over a season. The difference sits in the minimum hours, the deposit, the excluded costs and what happens when the aircraft goes technical. This guide covers the terms airlines should agree before signing a wet lease for 2027, and where there is room to negotiate.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">What does an ACMI contract cover?</h2>
+          <p class="mb-4"><strong>An ACMI contract is usually a master agreement with standard terms, plus a short confirmation for each aircraft and period.</strong> The master agreement covers responsibilities, insurance, liability and termination. The confirmation sets the commercial details: aircraft type and registration, base, dates, block-hour rate, minimum hours and deposit.</p>
+          <p class="mb-6">The lessor supplies the aircraft, crew, maintenance and insurance and keeps operational control under its own air operator certificate. The lessee sells the flights under its own flight numbers and pays the operating costs outside the ACMI rate. For when a wet lease makes sense in the first place, read our <a href="acmi-wet-lease-seasonal-demand.html" class="text-teal-500 hover:text-teal-400 underline">guide to ACMI for seasonal demand</a> and the <a href="acmi-vs-dry-lease.html" class="text-teal-500 hover:text-teal-400 underline">ACMI vs dry lease comparison</a>.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">Which commercial terms matter most?</h2>
+          <p class="mb-4"><strong>The block-hour rate gets the attention, but the minimum hours, deposit and positioning often move the total more.</strong></p>
+          <div class="overflow-x-auto mb-6">
+            <table class="w-full text-sm border-collapse">
+              <thead>
+                <tr class="bg-navy-900">
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">Term</th>
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">What it means</th>
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">What to ask for</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border border-navy-800 px-4 py-3">Block-hour rate</td>
+                  <td class="border border-navy-800 px-4 py-3">Price per hour, chocks off to chocks on</td>
+                  <td class="border border-navy-800 px-4 py-3">A fixed rate for the term; a clear rule for any fuel or crew-cost adjustment</td>
+                </tr>
+                <tr class="bg-navy-900/40">
+                  <td class="border border-navy-800 px-4 py-3">Minimum guaranteed hours (MGH)</td>
+                  <td class="border border-navy-800 px-4 py-3">Hours you pay for each month, flown or not</td>
+                  <td class="border border-navy-800 px-4 py-3">A seasonal MGH profile, carry-over of unused hours, or averaging over the term</td>
+                </tr>
+                <tr>
+                  <td class="border border-navy-800 px-4 py-3">Deposit</td>
+                  <td class="border border-navy-800 px-4 py-3">Security paid before the first flight</td>
+                  <td class="border border-navy-800 px-4 py-3">About one month of the minimum or less; offset against the last month</td>
+                </tr>
+                <tr class="bg-navy-900/40">
+                  <td class="border border-navy-800 px-4 py-3">Payment schedule</td>
+                  <td class="border border-navy-800 px-4 py-3">When each month is invoiced</td>
+                  <td class="border border-navy-800 px-4 py-3">Monthly in arrears, or in advance only against a smaller deposit</td>
+                </tr>
+                <tr>
+                  <td class="border border-navy-800 px-4 py-3">Positioning</td>
+                  <td class="border border-navy-800 px-4 py-3">Flying the aircraft to your base and back</td>
+                  <td class="border border-navy-800 px-4 py-3">Shared costs, or ferry hours counted towards the MGH</td>
+                </tr>
+                <tr class="bg-navy-900/40">
+                  <td class="border border-navy-800 px-4 py-3">Substitution</td>
+                  <td class="border border-navy-800 px-4 py-3">Replacement when the aircraft goes technical</td>
+                  <td class="border border-navy-800 px-4 py-3">A time limit, a like-for-like type, and who pays passenger care</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mb-6">Ask for each offer as a full monthly cost at your expected flying, not just the rate. That is the only fair way to compare a low rate with a high minimum against a higher rate with a lower one.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">How do minimum guaranteed hours work?</h2>
+          <p class="mb-4"><strong>The MGH is the number of block hours you pay for each month, whether you fly them or not.</strong> It protects the lessor, who has committed an aircraft and crews to you for the period.</p>
+          <div class="overflow-x-auto mb-6">
+            <table class="w-full text-sm border-collapse">
+              <thead>
+                <tr class="bg-navy-900">
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">Item</th>
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">A320, 250 MGH a month</th>
+                  <th class="border border-navy-800 px-4 py-3 text-left text-[#C8B283] font-semibold">A330, 200 MGH a month</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="border border-navy-800 px-4 py-3">Block-hour rate (indicative 2026)</td>
+                  <td class="border border-navy-800 px-4 py-3">$3,500</td>
+                  <td class="border border-navy-800 px-4 py-3">$8,000</td>
+                </tr>
+                <tr class="bg-navy-900/40">
+                  <td class="border border-navy-800 px-4 py-3">Monthly minimum (rate &#215; MGH)</td>
+                  <td class="border border-navy-800 px-4 py-3">$875,000</td>
+                  <td class="border border-navy-800 px-4 py-3">$1,600,000</td>
+                </tr>
+                <tr>
+                  <td class="border border-navy-800 px-4 py-3">Deposit at about one month</td>
+                  <td class="border border-navy-800 px-4 py-3">$875,000</td>
+                  <td class="border border-navy-800 px-4 py-3">$1,600,000</td>
+                </tr>
+                <tr class="bg-navy-900/40">
+                  <td class="border border-navy-800 px-4 py-3">Not included</td>
+                  <td class="border border-navy-800 px-4 py-3">Fuel, airport, navigation and handling charges</td>
+                  <td class="border border-navy-800 px-4 py-3">Fuel, airport, navigation and handling charges</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mb-6">The rates are indicative mid-points from our <a href="acmi-costs-explained.html" class="text-teal-500 hover:text-teal-400 underline">ACMI costs guide</a>. If a summer programme runs at 200 hours in June instead of the 250 guaranteed, the airline still pays for 250. A seasonal MGH profile, lower in the shoulder months, or averaging over the term reduces that risk. A deposit of about one month of the minimum is common and is usually offset against the final month.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">What costs sit outside the ACMI rate?</h2>
+          <p class="mb-4"><strong>Everything needed to operate the flight that is not the aircraft, crew, maintenance or insurance.</strong> In most contracts the lessee pays:</p>
+          <ul class="list-disc pl-6 mb-6 space-y-2">
+            <li><strong>Fuel and oil</strong>, often half or more of the total cost of each hour</li>
+            <li><strong>Airport, landing and navigation charges</strong>, including overflight fees</li>
+            <li><strong>Handling</strong>: passenger and cargo handling, ramp services, towing, de-icing</li>
+            <li><strong>Taxes</strong>: airport and passenger taxes and security charges</li>
+            <li><strong>Crew costs away from base</strong>: hotels, transport and allowances, unless the contract includes them</li>
+            <li><strong>Catering and cabin supplies</strong>, and any livery or branding work</li>
+          </ul>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">What operational terms should be agreed?</h2>
+          <p class="mb-4"><strong>Agree in writing how the operation will run, not only what it costs.</strong> The points that cause most disputes:</p>
+          <ul class="list-disc pl-6 mb-6 space-y-2">
+            <li><strong>Substitution</strong>: how many hours the lessor has to supply a replacement aircraft when the leased one goes technical, of what type, and who pays passenger care if it is late</li>
+            <li><strong>Lost hours</strong>: whether hours lost to the lessor&rsquo;s technical problems or crew shortages reduce the MGH</li>
+            <li><strong>Base and crew</strong>: where the aircraft and crews are based, duty limits on your schedule, and crew rest facilities</li>
+            <li><strong>Maintenance windows</strong>: planned checks during the term and how they fit your schedule</li>
+            <li><strong>Service standards</strong>: cabin service, catering, onboard sales and brand presentation</li>
+          </ul>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">How should insurance and liability be set?</h2>
+          <p class="mb-6"><strong>The lessor normally insures the aircraft and its own operation; the contract decides the limits and who else is covered.</strong> Check the hull all risks and hull war risks cover, the third-party and passenger liability limits, and the routes or regions excluded. Ask to be named as an additional insured, with a waiver of subrogation in your favour, and for certificates before the first flight. Routes near conflict zones may need extra war-risk cover; our <a href="war-risk-insurance-charter-operations.html" class="text-teal-500 hover:text-teal-400 underline">war-risk insurance guide</a> covers what to ask.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">What approvals are needed before the first flight?</h2>
+          <p class="mb-4"><strong>Most regulators must approve a wet lease before a foreign-registered aircraft flies a local airline&rsquo;s schedule.</strong> In the EU, a wet lease of an aircraft registered outside the EU is approved for up to seven months and can be renewed once (Regulation 1008/2008, Article 13). In the United States, the FAA asks for the lease, the aircraft and dates, and a statement of who will dispatch and follow the flights.</p>
+          <p class="mb-6">Destination states may also require a foreign operator permit for the lessor. Build several weeks into the start date, more for new routes, and make the contract conditional on the approvals being granted.</p>
+
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mt-12 mb-4">How can airlines negotiate a better deal in 2027?</h2>
+          <p class="mb-4"><strong>Use the softer market, compare several lessors and negotiate the whole package, not just the rate.</strong> ACMI flying fell more than 15% in 2026 to the end of the third quarter, according to ACC Aviation, with narrowbody demand down most. Our <a href="acmi-leasing-market-wet-damp-short-term.html" class="text-teal-500 hover:text-teal-400 underline">ACMI market guide</a> covers the trend.</p>
+          <ol class="list-decimal pl-6 mb-6 space-y-2">
+            <li><strong>Start early.</strong> For a summer programme, talk to lessors in the autumn or winter before, while they plan their own fleets.</li>
+            <li><strong>Compare full monthly costs.</strong> Rate, MGH, deposit, positioning and excluded costs together, at your expected flying.</li>
+            <li><strong>Trade commitment for price.</strong> A longer term or a firmer MGH can earn a lower rate; flexibility costs more.</li>
+            <li><strong>Settle the failure cases.</strong> Substitution, lost hours and early termination, before the season starts.</li>
+          </ol>
+          <p class="mb-6">As an independent broker, we source ACMI capacity from AOC holders, compare offers on these terms and coordinate approvals through our <a href="acmi-wet-lease.html" class="text-[#C8B283] hover:text-[#D9C89F] underline">ACMI and wet lease service</a>. Payments go directly to the lessor under its contract, and our broker fee is agreed upfront and shown on the quote. For peak dates, see the <a href="seasonal-charter-demand-calendar-2027.html" class="text-teal-500 hover:text-teal-400 underline">2027 seasonal demand calendar</a>.</p>
+        </div>
+
+        <section class="mt-16 pt-12 border-t border-navy-800">
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mb-8">Frequently Asked Questions</h2>
+          <div class="space-y-4">
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What is the most important term in an ACMI contract?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>The minimum guaranteed hours (MGH), together with the block-hour rate. The MGH sets the least the airline pays each month whether it flies those hours or not, so a low rate with a high MGH can cost more than a higher rate with a lower one.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How are block hours measured in an ACMI lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Usually from chocks off at departure to chocks on at arrival, often counted to the minute. The contract should say whose record counts, normally the technical log, and how hours are reported each month.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How much deposit does an ACMI lessor ask for?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Commonly about one month of the minimum guaranteed amount, paid before the first flight and returned or offset at the end. Some lessors also ask for each month to be paid in advance. Both points can be negotiated, especially in a softer market.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What costs are not included in the ACMI rate?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Fuel and oil; landing, navigation and handling charges; passenger and cargo handling; airport and passenger taxes; parking, de-icing and other ramp services; and often crew hotels and transport away from base. These can exceed the ACMI rate itself, so cost them before comparing offers.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">Who has operational control in an ACMI wet lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>The lessor. The aircraft flies on the lessor&rsquo;s air operator certificate, and the lessor dispatches the flights, rosters the crew and carries the safety responsibility. The lessee keeps the commercial side: its flight numbers, schedule and tickets.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What happens if the leased aircraft goes technical?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>The contract should say how fast the lessor must provide a replacement, who pays for passenger care and rebooking if it does not, and whether hours lost to the lessor&rsquo;s technical problems count towards the minimum. Agree these points in writing before the season.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">Can minimum guaranteed hours be reduced or carried over?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Often, if you ask early. Common options are a lower MGH in shoulder months, carrying unused hours into the next month, or averaging the MGH over the whole term instead of month by month.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What insurance should an ACMI contract cover?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>The lessor normally carries hull all risks, hull war risks and third-party and passenger liability for the aircraft. The contract should state the limits, name the lessee as an additional insured and include a waiver of subrogation in its favour.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What approvals are needed before a wet-leased aircraft can fly?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>The lessee&rsquo;s civil aviation authority usually has to approve the lease, and destination states may require a foreign operator permit for the lessor. In the EU, a wet lease of an aircraft registered outside the EU is approved for up to seven months, renewable once. Allow several weeks.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">Who do I pay when Skylinks Asia sources an ACMI lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-[#C8B283] text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>You pay the lessor directly, under its contract. Skylinks Asia is a broker and never takes or holds client payments. Deposits and refunds follow the lessor&rsquo;s terms, and our broker fee is agreed upfront and shown on the quote.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="mt-16 bg-navy-900 border border-[#C8B283]/30 rounded-lg p-8 md:p-10 text-center">
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mb-3">Comparing ACMI offers for 2027?</h2>
+          <p class="text-gray-400 mb-6 max-w-xl mx-auto">Send us the aircraft type, base, dates and expected block hours. We will come back with offers from AOC holders, compared on rate, minimum hours, deposit and terms.</p>
+          <div class="flex flex-col sm:flex-row gap-3 justify-center">
+            <a href="contact.html#contact-form" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-semibold px-8 py-3 rounded-lg transition-colors">REQUEST ACMI OFFERS</a>
+            <a href="acmi-wet-lease.html" class="inline-block border border-[#C8B283] text-[#C8B283] font-semibold px-8 py-3 rounded-lg hover:bg-[#C8B283] hover:text-navy-950 transition-colors">ACMI SERVICE</a>
+          </div>
+        </section>
+
+        <section class="mt-16">
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mb-8">Related Reading</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="acmi-costs-explained.html" class="group block bg-navy-900 border border-navy-800 rounded-lg overflow-hidden card-hover">
+              <div class="aspect-video overflow-hidden bg-navy-800">
+                <img src="hero-images/acmi-wet-lease.webp" alt="ACMI costs explained" class="w-full h-full object-cover blog-img" loading="lazy">
+              </div>
+              <div class="p-5">
+                <span class="text-[#C8B283] text-xs font-semibold tracking-[0.2em] uppercase">ACMI</span>
+                <h3 class="text-white font-semibold mt-2 leading-snug">ACMI Costs Explained: What Airlines Pay for a Wet Lease</h3>
+                <span class="text-gold-500 text-sm mt-3 inline-block">Read Article &rarr;</span>
+              </div>
+            </a>
+            <a href="acmi-leasing-market-wet-damp-short-term.html" class="group block bg-navy-900 border border-navy-800 rounded-lg overflow-hidden card-hover">
+              <div class="aspect-video overflow-hidden bg-navy-800">
+                <img src="hero-images/acmi-hero.webp" alt="ACMI leasing market" class="w-full h-full object-cover blog-img" loading="lazy">
+              </div>
+              <div class="p-5">
+                <span class="text-[#C8B283] text-xs font-semibold tracking-[0.2em] uppercase">ACMI</span>
+                <h3 class="text-white font-semibold mt-2 leading-snug">ACMI Leasing Market 2026: Wet, Damp and Short-Term Leases</h3>
+                <span class="text-gold-500 text-sm mt-3 inline-block">Read Article &rarr;</span>
+              </div>
+            </a>
+            <a href="acmi-vs-dry-lease.html" class="group block bg-navy-900 border border-navy-800 rounded-lg overflow-hidden card-hover">
+              <div class="aspect-video overflow-hidden bg-navy-800">
+                <img src="hero-images/acmi-vs-dry-lease.webp" alt="ACMI vs dry lease" class="w-full h-full object-cover blog-img" loading="lazy">
+              </div>
+              <div class="p-5">
+                <span class="text-[#C8B283] text-xs font-semibold tracking-[0.2em] uppercase">ACMI</span>
+                <h3 class="text-white font-semibold mt-2 leading-snug">ACMI vs Dry Lease: Which is Right?</h3>
+                <span class="text-gold-500 text-sm mt-3 inline-block">Read Article &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </article>
+
+  <footer class="bg-navy-950 border-t border-navy-800 pt-12 md:pt-16 pb-8">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 md:gap-10 mb-12">
+        <div class="md:col-span-2 lg:col-span-1">
+          <a href="index.html" class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
+              <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
+            </div>
+            <div class="flex flex-col leading-none">
+              <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
+              <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
+            </div>
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed">Your trusted partner for tailored aviation solutions, charter services, and specialized cargo logistics.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Charter Services</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="hajj-umrah.html" class="hover:text-teal-500 transition-colors">Passenger &amp; Pilgrim Charter</a></li>
+            <li><a href="urgent-cargo.html" class="hover:text-teal-500 transition-colors">Cargo &amp; Freight Charter</a></li>
+            <li><a href="acmi-wet-lease.html" class="hover:text-teal-500 transition-colors">ACMI / Wet Lease</a></li>
+            <li><a href="oil-gas.html" class="hover:text-teal-500 transition-colors">Oil &amp; Gas Equipment Charter</a></li>
+            <li><a href="humanitarian-cargo.html" class="hover:text-teal-500 transition-colors">Humanitarian Relief Flights</a></li>
+            <li><a href="cold-chain-pharma.html" class="hover:text-teal-500 transition-colors">Pharma &amp; Cold Chain</a></li>
+            <li><a href="dangerous-goods.html" class="hover:text-teal-500 transition-colors">Dangerous Goods (DGR)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-[#C8B283] font-semibold mb-4 uppercase text-sm tracking-wider">Private Jets</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="private-jet-charter.html" class="hover:text-[#C8B283] transition-colors">Private Jet Charter</a></li>
+            <li><a href="empty-legs.html" class="hover:text-[#C8B283] transition-colors">Empty Leg Flights</a></li>
+            <li><a href="private-jet-fleet.html" class="hover:text-[#C8B283] transition-colors">Private Jet Fleet</a></li>
+            <li><a href="private-jet-quote.html" class="hover:text-[#C8B283] transition-colors">VIP Jet Quote</a></li>
+          </ul>
+          <div class="mt-6">
+            <span class="text-teal-500 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Regional Empty Legs</span>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li><a href="empty-legs-middle-east.html" class="hover:text-teal-500 transition-colors">Empty Legs Middle East</a></li>
+              <li><a href="empty-legs-asia.html" class="hover:text-teal-500 transition-colors">Empty Legs Asia</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Company</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="about.html" class="hover:text-teal-500 transition-colors">About Us</a></li>
+            <li><a href="fleet.html" class="hover:text-teal-500 transition-colors">Charter Fleet</a></li>
+            <li><a href="safety.html" class="hover:text-teal-500 transition-colors">Safety &amp; Compliance</a></li>
+            <li><a href="blog.html" class="hover:text-teal-500 transition-colors">Aviation Insights</a></li>
+            <li><a href="terms.html" class="hover:text-teal-500 transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="privacy.html" class="hover:text-teal-500 transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Contact Us</h4>
+          <ul class="space-y-4 text-gray-400 text-sm">
+            <li class="flex items-start gap-3">
+              <iconify-icon icon="lucide:map-pin" class="text-teal-500 mt-1 shrink-0 text-lg"></iconify-icon>
+              <span>1-C Mohammadi Plaza, Jinnah Ave. Islamabad</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:phone" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="tel:+923097778000" class="hover:text-teal-500 transition">+92 309 777 8000</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:mail" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="mailto:charter@skylinks.asia" class="hover:text-teal-500 transition">charter@skylinks.asia</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:message-circle" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="hover:text-teal-500 transition">+92 320 548 7700</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-navy-800 pt-6 flex flex-col md:flex-row justify-center items-center gap-4">
+        <p class="text-gray-500 text-sm text-center">&copy; <span id="current-year"></span> Skylinks Asia Aviation. All rights reserved. Aircraft charter brokerage &mdash; not a direct air carrier.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="wa-widget" class="fixed bottom-24 right-6 z-[100] hidden">
+    <div class="bg-navy-800 border border-teal-500/30 rounded-lg shadow-2xl w-80 max-w-[calc(100vw-3rem)] overflow-hidden">
+      <div class="bg-teal-500 text-white p-4 flex justify-between items-center">
+        <div>
+          <h3 class="font-bold text-lg">Chat with us</h3>
+          <p class="text-xs opacity-90">Typically replies instantly</p>
+        </div>
+        <button id="wa-close" class="text-white hover:text-gray-200 transition-colors" aria-label="Close chat">
+          <iconify-icon icon="lucide:x" class="text-xl"></iconify-icon>
+        </button>
+      </div>
+      <div class="p-4 bg-navy-900">
+        <p class="text-gray-400 text-sm mb-4">Hello! &#128075; How can we help you with your charter requirements today?</p>
+        <textarea id="wa-message" rows="3" class="w-full bg-navy-800 border border-navy-700 text-sm text-white p-2 rounded mb-3 focus:outline-none focus:border-teal-500" placeholder="Type your message..."></textarea>
+        <a id="wa-send" href="https://wa.me/923205487700?text=Hello%2C%20I%20would%20like%20to%20get%20a%20quote." target="_blank" rel="noopener noreferrer" class="w-full bg-teal-500 hover:bg-teal-600 text-white text-center font-semibold py-2 rounded transition-colors flex items-center justify-center gap-2">
+          <iconify-icon icon="mdi:whatsapp"></iconify-icon> Send Message
+        </a>
+      </div>
+    </div>
+  </div>
+  <button id="wa-toggle" class="fixed bottom-6 right-6 z-[101] bg-teal-500 text-white w-16 h-16 rounded-full shadow-lg flex items-center justify-center hover:bg-teal-600 transition-transform hover:scale-110" aria-label="Open chat">
+    <iconify-icon icon="mdi:whatsapp" class="text-3xl"></iconify-icon>
+  </button>
+
+  <script>
+    // ===== Mobile Menu =====
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let isMenuOpen = false;
+    function closeMenu() {
+      isMenuOpen = false;
+      mobileMenu.classList.add('translate-x-full');
+      mobileMenu.classList.remove('translate-x-0');
+      document.body.style.overflow = '';
+    }
+    menuToggle.addEventListener('click', () => {
+      isMenuOpen = !isMenuOpen;
+      if (isMenuOpen) {
+        mobileMenu.classList.remove('translate-x-full');
+        mobileMenu.classList.add('translate-x-0');
+        document.body.style.overflow = 'hidden';
+      } else { closeMenu(); }
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => { closeMenu(); });
+    });
+
+    // ===== IntersectionObserver for .fade-in =====
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // ===== Dynamic Year =====
+    const yearEl = document.getElementById('current-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // ===== WhatsApp Widget =====
+    const waWidget = document.getElementById('wa-widget');
+    const waToggle = document.getElementById('wa-toggle');
+    const waClose = document.getElementById('wa-close');
+    const waMessage = document.getElementById('wa-message');
+    const waSend = document.getElementById('wa-send');
+    if (waToggle) {
+      waToggle.addEventListener('click', () => {
+        waWidget.classList.toggle('hidden');
+        waToggle.classList.toggle('hidden');
+      });
+      waClose.addEventListener('click', () => {
+        waWidget.classList.add('hidden');
+        waToggle.classList.remove('hidden');
+      });
+      waMessage.addEventListener('input', () => {
+        const msg = encodeURIComponent(waMessage.value || 'Hello, I would like to get a quote.');
+        waSend.href = 'https://wa.me/923205487700?text=' + msg;
+      });
+    }
+
+    // ===== Query-String Auto-Fill =====
+    (function prefillFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const map = {
+        'departure':   'input[name="departure"]',
+        'destination': 'input[name="destination"]',
+        'flightDate':  'input[name="flightDate"]',
+        'aircraft':    'input[name="aircraftPref"]',
+        'pax':         'input[name="paxCount"]'
+      };
+      Object.keys(map).forEach(key => {
+        const val = params.get(key);
+        if (!val) return;
+        const field = document.querySelector(map[key]);
+        if (!field) return;
+        let decoded = decodeURIComponent(val);
+        if (key === 'pax' && !/pax/i.test(decoded)) decoded = decoded + ' Pax';
+        field.value = decoded;
+      });
+    })();
+
+    // ===== FAQ Toggle =====
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      if (!item) return;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    // ===== Fleet Filter =====
+    function filterFleet(type, color) {
+      const cards = document.querySelectorAll('.fleet-card');
+      if (!cards.length) return;
+      const accent = (color === 'gold') ? 'gold' : 'teal';
+      const accentClasses = [
+        'border-teal-500', 'text-teal-500', 'bg-teal-500/10',
+        'border-gold-500', 'text-gold-500', 'bg-gold-500/10',
+        'border-[#C8B283]', 'text-[#C8B283]', 'bg-[#C8B283]/10'
+      ];
+      const tabs = document.querySelectorAll('.fleet-tab');
+      tabs.forEach(tab => {
+        accentClasses.forEach(c => tab.classList.remove(c));
+        if (tab.dataset.filter === type) {
+          tab.classList.add(
+            'border-' + accent + '-500',
+            'text-' + accent + '-500',
+            'bg-' + accent + '-500/10'
+          );
+          tab.classList.remove('border-white/10', 'text-gray-400');
+        } else {
+          tab.classList.add('border-white/10', 'text-gray-400');
+        }
+      });
+      cards.forEach(card => {
+        if (type === 'all' || card.dataset.type === type) {
+          card.style.display = '';
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(10px)';
+          requestAnimationFrame(() => {
+            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          });
+        } else { card.style.display = 'none'; }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1990,5 +1990,13 @@
  "CNX": {
   "city": "Chiang Mai",
   "country": "Thailand"
+ },
+ "EPGD": {
+  "city": "Gdansk",
+  "country": "Poland"
+ },
+ "GDN": {
+  "city": "Gdansk",
+  "country": "Poland"
  }
 }

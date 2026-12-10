@@ -16,7 +16,8 @@
     "acmi-wet-lease-seasonal-demand.html",
     "seasonal-charter-demand-calendar-2027.html",
     "acmi-wet-lease.html",
-    "blog-2.html"
+    "blog-2.html",
+    "acmi-contract-negotiation-guide.html"
    ]
   },
   "acmi-vs-dry-lease.html": {
@@ -25,7 +26,8 @@
     "acmi-wet-lease-seasonal-demand.html",
     "seasonal-charter-demand-calendar-2027.html",
     "acmi-costs-explained.html",
-    "acmi-wet-lease.html"
+    "acmi-wet-lease.html",
+    "acmi-contract-negotiation-guide.html"
    ]
   },
   "acmi-wet-lease-seasonal-demand.html": {
@@ -501,7 +503,8 @@
     "seasonal-charter-demand-calendar-2027.html",
     "repatriation-government.html",
     "how-air-charter-brokerage-works.html",
-    "acmi-wet-lease.html"
+    "acmi-wet-lease.html",
+    "acmi-contract-negotiation-guide.html"
    ]
   },
   "midsize-jet-charter-learjet-45xr-hawker-400xp.html": {
@@ -547,6 +550,14 @@
     "private-jet-charter-asia-complete-guide.html",
     "how-much-does-charter-cost.html",
     "empty-leg-flights-dubai-europe.html"
+   ]
+  },
+  "acmi-contract-negotiation-guide.html": {
+   "links": [
+    "acmi-costs-explained.html",
+    "acmi-leasing-market-wet-damp-short-term.html",
+    "acmi-vs-dry-lease.html",
+    "acmi-wet-lease-seasonal-demand.html"
    ]
   }
  }
