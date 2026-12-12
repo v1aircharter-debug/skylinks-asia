@@ -2014,5 +2014,45 @@
  "OOL": {
   "city": "Gold Coast",
   "country": "Australia"
+ },
+ "HLMS": {
+  "city": "Misurata",
+  "country": "Libya"
+ },
+ "MRA": {
+  "city": "Misurata",
+  "country": "Libya"
+ },
+ "EHAM": {
+  "city": "Amsterdam",
+  "country": "Netherlands"
+ },
+ "AMS": {
+  "city": "Amsterdam",
+  "country": "Netherlands"
+ },
+ "WBKS": {
+  "city": "Sandakan",
+  "country": "Malaysia"
+ },
+ "SDK": {
+  "city": "Sandakan",
+  "country": "Malaysia"
+ },
+ "WAHS": {
+  "city": "Semarang",
+  "country": "Indonesia"
+ },
+ "SRG": {
+  "city": "Semarang",
+  "country": "Indonesia"
+ },
+ "YSCB": {
+  "city": "Canberra",
+  "country": "Australia"
+ },
+ "CBR": {
+  "city": "Canberra",
+  "country": "Australia"
  }
 }
