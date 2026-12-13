@@ -180,7 +180,8 @@
     "international-medical-evacuation-guide.html",
     "hajj-umrah-charter-guide.html",
     "corporate-travel-charter-guide.html",
-    "group-corporate.html"
+    "group-corporate.html",
+    "group-incentive-travel-charter.html"
    ]
   },
   "gulf-india-turkey-business-aviation.html": {
@@ -527,7 +528,8 @@
     "private-jet-charter-asia-complete-guide.html",
     "private-jet-charter-pakistan.html",
     "gulf-india-turkey-business-aviation.html",
-    "charter-broker-vs-aoc-holder-safety.html"
+    "charter-broker-vs-aoc-holder-safety.html",
+    "group-incentive-travel-charter.html"
    ]
   },
   "empty-leg-flights-hong-kong-price-guide.html": {
@@ -558,6 +560,14 @@
     "acmi-leasing-market-wet-damp-short-term.html",
     "acmi-vs-dry-lease.html",
     "acmi-wet-lease-seasonal-demand.html"
+   ]
+  },
+  "group-incentive-travel-charter.html": {
+   "links": [
+    "corporate-travel-charter-guide.html",
+    "group-charter-flights-moving-200-passengers.html",
+    "seasonal-charter-demand-calendar-2027.html",
+    "group-corporate.html"
    ]
   }
  }
