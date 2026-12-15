@@ -2054,5 +2054,77 @@
  "CBR": {
   "city": "Canberra",
   "country": "Australia"
+ },
+ "PANC": {
+  "city": "Anchorage",
+  "country": "United States"
+ },
+ "ANC": {
+  "city": "Anchorage",
+  "country": "United States"
+ },
+ "KBFI": {
+  "city": "Seattle",
+  "country": "United States"
+ },
+ "BFI": {
+  "city": "Seattle",
+  "country": "United States"
+ },
+ "ZSWF": {
+  "city": "Weifang",
+  "country": "China"
+ },
+ "WEF": {
+  "city": "Weifang",
+  "country": "China"
+ },
+ "KSFO": {
+  "city": "San Francisco",
+  "country": "United States"
+ },
+ "SFO": {
+  "city": "San Francisco",
+  "country": "United States"
+ },
+ "ZJSY": {
+  "city": "Sanya",
+  "country": "China"
+ },
+ "SYX": {
+  "city": "Sanya",
+  "country": "China"
+ },
+ "ZHCC": {
+  "city": "Zhengzhou",
+  "country": "China"
+ },
+ "CGO": {
+  "city": "Zhengzhou",
+  "country": "China"
+ },
+ "ZLIC": {
+  "city": "Yinchuan",
+  "country": "China"
+ },
+ "INC": {
+  "city": "Yinchuan",
+  "country": "China"
+ },
+ "LTFD": {
+  "city": "Edremit",
+  "country": "Turkey"
+ },
+ "EDO": {
+  "city": "Edremit",
+  "country": "Turkey"
+ },
+ "EPLB": {
+  "city": "Lublin",
+  "country": "Poland"
+ },
+ "LUZ": {
+  "city": "Lublin",
+  "country": "Poland"
  }
 }
