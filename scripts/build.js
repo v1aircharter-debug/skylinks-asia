@@ -178,6 +178,46 @@ Object.keys(pagesCfg).forEach(function (file) {
   summary.push([file, counts.join('  ')]);
 });
 
+// Homepage "Latest Empty Legs" (Rule L11, Boss approval 2026-12-16).
+// Fills the cards between <!--HOME-EMPTY-LEGS:START--> and <!--HOME-EMPTY-LEGS:END--> in index.html
+// with the 6 soonest live flights that show a price (soonest unpriced ones fill any gap), and the
+// "Updated ... · N live empty legs" line between <!--HOME-EL-META--> markers.
+// A problem here never stops the deploy; the homepage simply keeps its previous cards.
+(function () {
+  var HOME = 'index.html', COUNT = 6;
+  var full = path.join(ROOT, HOME);
+  if (!fs.existsSync(full)) return;
+  var html = fs.readFileSync(full, 'utf8');
+  var open = '<!--HOME-EMPTY-LEGS:START-->', close = '<!--HOME-EMPTY-LEGS:END-->';
+  var a = html.indexOf(open), b = html.indexOf(close);
+  if (a < 0 && b < 0) return;
+  if (a < 0 || b < a) { console.log('Homepage cards skipped: markers missing or out of order.'); return; }
+  var pad = indentOf(html, a);
+  var live = flights.filter(function (f) { return core.isLive(f, TODAY); })
+    .sort(function (x, y) { return x.date < y.date ? -1 : x.date > y.date ? 1 : x.id - y.id; });
+  var pick = live.filter(function (f) { return f.price; }).slice(0, COUNT);
+  if (pick.length < COUNT) pick = pick.concat(live.filter(function (f) { return pick.indexOf(f) < 0; }).slice(0, COUNT - pick.length));
+  var style = (pagesCfg['empty-legs.html'] || {}).style || {};
+  var body;
+  if (pick.length) {
+    body = core.gridHtml(pick, style, pad).replace(/ fade-in/g, '');
+  } else {
+    body = [
+      '<div class="bg-navy-900 border border-[#C8B283]/20 p-6 md:p-10 text-center rounded-lg">',
+      '  <iconify-icon icon="ph:airplane-takeoff-duotone" class="text-[#C8B283] text-5xl mb-4"></iconify-icon>',
+      '  <h3 class="text-xl font-display text-white mb-2">New Empty Legs Are on the Way</h3>',
+      '  <p class="text-sm text-gray-400 max-w-md mx-auto">Operator listings are refreshed almost every day. Register your route and our desk will alert you by WhatsApp when a matching flight is listed.</p>',
+      '  <a href="' + (style.empty_href || 'empty-leg-alerts.html') + '" class="inline-flex items-center gap-2 mt-6 bg-teal-500 hover:bg-teal-600 text-white text-sm font-semibold px-6 py-3 transition-colors rounded-lg">REGISTER YOUR ROUTE <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>',
+      '</div>'
+    ].map(function (l) { return pad + l; }).join('\n');
+  }
+  html = html.slice(0, a) + open + '\n' + body + '\n' + pad + close + html.slice(b + close.length);
+  var meta = 'Updated ' + updatedText + (live.length ? ' &middot; ' + live.length + ' live empty leg' + (live.length === 1 ? '' : 's') : '');
+  html = html.replace(/<!--HOME-EL-META-->[^<]*<!--\/HOME-EL-META-->/, '<!--HOME-EL-META-->' + meta + '<!--/HOME-EL-META-->');
+  outputs[HOME] = html;
+  summary.push([HOME, 'home=' + pick.length + ' (live ' + live.length + ')']);
+})();
+
 if (errors.length) fail(errors);
 
 var changed = [];

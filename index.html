@@ -445,6 +445,212 @@
     </div>
   </section>
 
+
+  <!-- PRIVATE AVIATION (Rule L11) -->
+  <section id="private-aviation" class="py-24 bg-navy-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- A. Static banner -->
+      <div class="border border-[#C8B283]/40 bg-navy-900 rounded-2xl p-8 md:p-12 mb-16 fade-in">
+        <div class="grid lg:grid-cols-3 gap-8 items-center">
+          <div class="lg:col-span-2">
+            <span class="text-xs font-semibold tracking-[0.2em] uppercase text-[#C8B283]">Private Aviation</span>
+            <h2 class="text-3xl md:text-5xl font-display tracking-tight mt-4 gold-gradient-text">Private Jet &amp; Empty Leg Charter</h2>
+            <p class="text-gray-400 font-light leading-relaxed mt-5 max-w-2xl">Light, midsize, heavy and long-range jets from licensed operators across Asia, the Middle East and Europe, and one-way empty legs, usually 25% to 75% below a full charter, refreshed from operator listings almost every day.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-3">
+            <a href="private-jet-charter.html" class="inline-flex items-center justify-center gap-2 bg-[#C8B283] hover:bg-[#D9C89F] text-navy-950 text-sm font-semibold px-6 py-3 rounded-lg transition-colors">EXPLORE PRIVATE JETS <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+            <a href="empty-legs.html" class="inline-flex items-center justify-center gap-2 border border-[#C8B283] text-[#C8B283] hover:bg-[#C8B283] hover:text-navy-950 text-sm font-semibold px-6 py-3 rounded-lg transition-colors">VIEW EMPTY LEGS <iconify-icon icon="lucide:arrow-right"></iconify-icon></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- B. Latest empty legs (injected by scripts/build.js from data/flights.json) -->
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8 fade-in">
+        <div>
+          <h3 class="text-2xl md:text-3xl font-display tracking-tight text-white">Latest Empty Legs</h3>
+          <p class="text-gray-500 text-sm mt-2"><!--HOME-EL-META-->Updated 16 Dec 2026 &middot; 75 live empty legs<!--/HOME-EL-META--></p>
+        </div>
+        <a href="empty-legs.html" class="text-[#C8B283] text-sm font-semibold hover:underline">View all live empty legs &rarr;</a>
+      </div>
+      <!--HOME-EMPTY-LEGS:START-->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Shenzhen → Shanghai -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Shenzhen → Shanghai</p>
+              <p class="text-gray-500 text-xs">China · ZGSZ → ZSPD</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Gulfstream G450</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">16 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 14 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: ¥89,900 CNY</span>
+            <a href="private-jet-quote.html?departure=Shenzhen%20(ZGSZ)&destination=Shanghai%20(ZSPD)&flightDate=2026-12-16&aircraft=Gulfstream%20G450&pax=14" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Dubai → Bahrain -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Dubai → Bahrain</p>
+              <p class="text-gray-500 text-xs">UAE / Bahrain · OMDB → OBBI</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Gulfstream G600</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">16 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 16 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: $28,000 USD</span>
+            <a href="private-jet-quote.html?departure=Dubai%20(OMDB)&destination=Bahrain%20(OBBI)&flightDate=2026-12-16&aircraft=Gulfstream%20G600&pax=16" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Maafaru → Dubai -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Maafaru → Dubai</p>
+              <p class="text-gray-500 text-xs">Maldives / UAE · VRDA → OMDB</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Global Express XRS</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">16 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 13 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: $41,618 USD</span>
+            <a href="private-jet-quote.html?departure=Maafaru%20(VRDA)&destination=Dubai%20(OMDB)&flightDate=2026-12-16&aircraft=Global%20Express%20XRS&pax=13" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Tokyo → Shanghai -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Tokyo → Shanghai</p>
+              <p class="text-gray-500 text-xs">Japan / China · RJAA → ZSPD</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Gulfstream G450</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">17 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 14 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: ¥200,000 CNY</span>
+            <a href="private-jet-quote.html?departure=Tokyo%20(RJAA)&destination=Shanghai%20(ZSPD)&flightDate=2026-12-17&aircraft=Gulfstream%20G450&pax=14" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Shenzhen → Kunming -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Shenzhen → Kunming</p>
+              <p class="text-gray-500 text-xs">China · ZGSZ → ZPPP</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Gulfstream G550</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">17 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 16 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: ¥130,000 CNY</span>
+            <a href="private-jet-quote.html?departure=Shenzhen%20(ZGSZ)&destination=Kunming%20(ZPPP)&flightDate=2026-12-17&aircraft=Gulfstream%20G550&pax=16" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Shanghai → Weifang -->
+        <div class="border border-navy-700 bg-navy-800 p-6 rounded-lg flex flex-col">
+          <div class="flex justify-between items-start mb-4">
+            <div>
+              <p class="text-white font-semibold text-lg">Shanghai → Weifang</p>
+              <p class="text-gray-500 text-xs">China · ZSPD → ZSWF</p>
+            </div>
+            <span class="bg-[#C8B283]/10 text-[#C8B283] text-xs px-2 py-1 rounded font-medium">Gulfstream G450</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4 mt-4 pt-4 border-t border-navy-700">
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Date</p>
+              <p class="text-gray-300 text-sm">17 Dec 2026</p>
+            </div>
+            <div>
+              <p class="text-gray-500 text-[10px] uppercase tracking-wider">Capacity</p>
+              <p class="text-gray-300 text-sm">Up to 14 Seats</p>
+            </div>
+          </div>
+          <div class="mt-4 pt-4 border-t border-navy-700 flex justify-between items-center">
+            <span class="text-gray-400 text-xs">Price: ¥70,000 CNY</span>
+            <a href="private-jet-quote.html?departure=Shanghai%20(ZSPD)&destination=Weifang%20(ZSWF)&flightDate=2026-12-17&aircraft=Gulfstream%20G450&pax=14" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now →</a>
+          </div>
+        </div>
+
+      </div>
+      <!--HOME-EMPTY-LEGS:END-->
+
+      <!-- C. Regional link grid -->
+      <div class="mt-16 border-t border-navy-800 pt-12 fade-in">
+        <h3 class="text-xl md:text-2xl font-display tracking-tight text-white mb-8">Browse Empty Legs by Region and Route</h3>
+        <div class="grid md:grid-cols-3 gap-10">
+          <div>
+            <p class="text-gray-500 text-[11px] uppercase tracking-wider mb-4">Regions</p>
+            <div class="flex flex-wrap gap-2"><a href="empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">All Empty Legs</a><a href="empty-legs-middle-east.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Middle East</a><a href="empty-legs-asia.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Asia</a></div>
+          </div>
+          <div>
+            <p class="text-gray-500 text-[11px] uppercase tracking-wider mb-4">From the Hubs</p>
+            <div class="flex flex-wrap gap-2"><a href="dubai-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Dubai</a><a href="doha-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Doha</a><a href="riyadh-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Riyadh</a><a href="jeddah-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Jeddah</a><a href="istanbul-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Istanbul</a><a href="hong-kong-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Hong Kong</a><a href="singapore-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Singapore</a><a href="tokyo-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Tokyo</a><a href="shanghai-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Shanghai</a></div>
+          </div>
+          <div>
+            <p class="text-gray-500 text-[11px] uppercase tracking-wider mb-4">Popular Corridors</p>
+            <div class="flex flex-wrap gap-2"><a href="dubai-london-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Dubai &ndash; London</a><a href="dubai-riyadh-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Dubai &ndash; Riyadh</a><a href="riyadh-jeddah-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Riyadh &ndash; Jeddah</a><a href="istanbul-ankara-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Istanbul &ndash; Ankara</a><a href="istanbul-bodrum-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Istanbul &ndash; Bodrum</a><a href="istanbul-moscow-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Istanbul &ndash; Moscow</a><a href="hong-kong-singapore-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Hong Kong &ndash; Singapore</a><a href="shanghai-hong-kong-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Shanghai &ndash; Hong Kong</a><a href="singapore-bali-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Singapore &ndash; Bali</a><a href="tokyo-seoul-empty-legs.html" class="inline-block border border-navy-700 hover:border-[#C8B283]/60 hover:text-[#C8B283] text-gray-300 text-sm px-3 py-1.5 rounded-full transition-colors">Tokyo &ndash; Seoul</a></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <section id="how-it-works" class="py-24 bg-navy-950">
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-16 fade-in">
