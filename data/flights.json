@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "flights": [
   {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "date_end": "2026-12-17",
    "from": "ZGSZ",
    "to": "LCLK",
@@ -16,18 +16,6 @@
   },
   {
    "date": "2026-12-16",
-   "from": "ZBAA",
-   "to": "ZSPD",
-   "aircraft": "Gulfstream G450",
-   "seats": 14,
-   "seats_est": true,
-   "duration_min": 95,
-   "duration_est": true,
-   "price": 90000,
-   "currency": "CNY"
-  },
-  {
-   "date": "2026-12-16",
    "from": "ZGSZ",
    "to": "ZSPD",
    "aircraft": "Gulfstream G450",
@@ -37,18 +25,6 @@
    "duration_est": true,
    "price": 89900,
    "currency": "CNY"
-  },
-  {
-   "date": "2026-12-16",
-   "from": "ZHHH",
-   "to": "PANC",
-   "aircraft": "Gulfstream G550",
-   "seats": 16,
-   "seats_est": true,
-   "duration_min": 530,
-   "duration_est": true,
-   "price": null,
-   "currency": null
   },
   {
    "date": "2026-12-16",
@@ -131,6 +107,18 @@
    "seats": 12,
    "seats_est": true,
    "duration_min": 230,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-16",
+   "from": "LTFJ",
+   "to": "LSGG",
+   "aircraft": "Falcon 50EX",
+   "seats": 9,
+   "seats_est": true,
+   "duration_min": 170,
    "duration_est": true,
    "price": null,
    "currency": null
@@ -793,6 +781,140 @@
    "seats": 16,
    "seats_est": true,
    "duration_min": 380,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-25",
+   "from": "VTBS",
+   "to": "VTCC",
+   "aircraft": "Gulfstream GV",
+   "seats": 16,
+   "seats_est": true,
+   "duration_min": 60,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "date_end": "2026-12-27",
+   "from": "VIDP",
+   "to": "RJAA",
+   "aircraft": "Gulfstream G650ER",
+   "seats": 14,
+   "seats_est": true,
+   "duration_min": 425,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "VRMM",
+   "to": "VEGY",
+   "aircraft": "Falcon 7X",
+   "seats": 12,
+   "seats_est": true,
+   "duration_min": 210,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "date_end": "2026-12-27",
+   "from": "VRMM",
+   "to": "VIDP",
+   "aircraft": "Legacy 600",
+   "seats": 13,
+   "seats_est": true,
+   "duration_min": 220,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "VRDA",
+   "to": "EGGW",
+   "aircraft": "Falcon 7X",
+   "seats": 12,
+   "seats_est": true,
+   "duration_min": 635,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "LTFJ",
+   "to": "EFOU",
+   "aircraft": "Global 5000",
+   "seats": 13,
+   "seats_est": true,
+   "duration_min": 205,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "OTBD",
+   "to": "LSZS",
+   "aircraft": "Global 7500",
+   "seats": 14,
+   "seats_est": true,
+   "price": 97037,
+   "currency": "USD"
+  },
+  {
+   "date": "2026-12-26",
+   "date_end": "2026-12-28",
+   "from": "LTFJ",
+   "to": "EGGW",
+   "aircraft": "Citation XLS+",
+   "seats": 9,
+   "seats_est": true,
+   "duration_min": 220,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "date_end": "2026-12-30",
+   "from": "OERK",
+   "to": "LTFJ",
+   "aircraft": "Gulfstream GIV",
+   "seats": 14,
+   "seats_est": true,
+   "duration_min": 200,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "WMKL",
+   "to": "VTBS",
+   "aircraft": "Gulfstream GV",
+   "seats": 16,
+   "seats_est": true,
+   "duration_min": 75,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-26",
+   "from": "VTSP",
+   "to": "VTBS",
+   "aircraft": "Hawker 850XP",
+   "seats": 8,
+   "seats_est": true,
+   "duration_min": 75,
    "duration_est": true,
    "price": null,
    "currency": null

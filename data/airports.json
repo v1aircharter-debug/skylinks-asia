@@ -2126,5 +2126,21 @@
  "LUZ": {
   "city": "Lublin",
   "country": "Poland"
+ },
+ "VEGY": {
+  "city": "Gaya",
+  "country": "India"
+ },
+ "GAY": {
+  "city": "Gaya",
+  "country": "India"
+ },
+ "EFOU": {
+  "city": "Oulu",
+  "country": "Finland"
+ },
+ "OUL": {
+  "city": "Oulu",
+  "country": "Finland"
  }
 }
