@@ -184,7 +184,8 @@
     "hajj-umrah-charter-guide.html",
     "corporate-travel-charter-guide.html",
     "group-corporate.html",
-    "group-incentive-travel-charter.html"
+    "group-incentive-travel-charter.html",
+    "group-charter-ski-season-guide.html"
    ]
   },
   "gulf-india-turkey-business-aviation.html": {
@@ -532,7 +533,8 @@
     "private-jet-charter-pakistan.html",
     "gulf-india-turkey-business-aviation.html",
     "charter-broker-vs-aoc-holder-safety.html",
-    "group-incentive-travel-charter.html"
+    "group-incentive-travel-charter.html",
+    "group-charter-ski-season-guide.html"
    ]
   },
   "empty-leg-flights-hong-kong-price-guide.html": {
@@ -570,7 +572,8 @@
     "corporate-travel-charter-guide.html",
     "group-charter-flights-moving-200-passengers.html",
     "seasonal-charter-demand-calendar-2027.html",
-    "group-corporate.html"
+    "group-corporate.html",
+    "group-charter-ski-season-guide.html"
    ]
   },
   "empty-legs-zurich-ski-season.html": {
@@ -578,7 +581,16 @@
     "empty-leg-flights-dubai-europe.html",
     "dubai-europe-empty-legs-december-availability.html",
     "empty-leg-flights-explained.html",
-    "empty-leg-alerts.html"
+    "empty-leg-alerts.html",
+    "group-charter-ski-season-guide.html"
+   ]
+  },
+  "group-charter-ski-season-guide.html": {
+   "links": [
+    "group-incentive-travel-charter.html",
+    "group-charter-flights-moving-200-passengers.html",
+    "empty-legs-zurich-ski-season.html",
+    "group-corporate.html"
    ]
   }
  }

@@ -508,6 +508,14 @@
   "NEXTANT 400XTI": {
    "category": "Light",
    "seats": 7
+  },
+  "AIRBUS ACJ A318 ELITE": {
+   "category": "VIP airliner",
+   "seats": 18
+  },
+  "AIRBUS ACJ319 PREMIUM": {
+   "category": "VIP airliner",
+   "seats": 50
   }
  }
 }

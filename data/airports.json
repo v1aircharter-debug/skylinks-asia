@@ -2142,5 +2142,169 @@
  "OUL": {
   "city": "Oulu",
   "country": "Finland"
+ },
+ "LTBA": {
+  "city": "Istanbul",
+  "country": "Türkiye"
+ },
+ "ISL": {
+  "city": "Istanbul",
+  "country": "Türkiye"
+ },
+ "OKKK": {
+  "city": "Kuwait City",
+  "country": "Kuwait"
+ },
+ "OMAD": {
+  "city": "Abu Dhabi",
+  "country": "UAE"
+ },
+ "AZI": {
+  "city": "Abu Dhabi",
+  "country": "UAE"
+ },
+ "WSSL": {
+  "city": "Singapore",
+  "country": "Singapore"
+ },
+ "XSP": {
+  "city": "Singapore",
+  "country": "Singapore"
+ },
+ "WMSA": {
+  "city": "Kuala Lumpur",
+  "country": "Malaysia"
+ },
+ "SZB": {
+  "city": "Kuala Lumpur",
+  "country": "Malaysia"
+ },
+ "WIHH": {
+  "city": "Jakarta",
+  "country": "Indonesia"
+ },
+ "HLP": {
+  "city": "Jakarta",
+  "country": "Indonesia"
+ },
+ "VTBD": {
+  "city": "Bangkok",
+  "country": "Thailand"
+ },
+ "DMK": {
+  "city": "Bangkok",
+  "country": "Thailand"
+ },
+ "RCSS": {
+  "city": "Taipei",
+  "country": "Taiwan"
+ },
+ "TSA": {
+  "city": "Taipei",
+  "country": "Taiwan"
+ },
+ "EGSS": {
+  "city": "London",
+  "country": "United Kingdom"
+ },
+ "STN": {
+  "city": "London",
+  "country": "United Kingdom"
+ },
+ "EGLC": {
+  "city": "London",
+  "country": "United Kingdom"
+ },
+ "LCY": {
+  "city": "London",
+  "country": "United Kingdom"
+ },
+ "EGCC": {
+  "city": "Manchester",
+  "country": "United Kingdom"
+ },
+ "MAN": {
+  "city": "Manchester",
+  "country": "United Kingdom"
+ },
+ "UCFM": {
+  "city": "Bishkek",
+  "country": "Kyrgyzstan"
+ },
+ "UZTP": {
+  "city": "Tashkent",
+  "country": "Uzbekistan"
+ },
+ "EFRO": {
+  "city": "Rovaniemi",
+  "country": "Finland"
+ },
+ "RVN": {
+  "city": "Rovaniemi",
+  "country": "Finland"
+ },
+ "EFKT": {
+  "city": "Kittila",
+  "country": "Finland"
+ },
+ "KTT": {
+  "city": "Kittila",
+  "country": "Finland"
+ },
+ "VOML": {
+  "city": "Mangalore",
+  "country": "India"
+ },
+ "IXE": {
+  "city": "Mangalore",
+  "country": "India"
+ },
+ "VRMH": {
+  "city": "Hanimaadhoo",
+  "country": "Maldives"
+ },
+ "HAQ": {
+  "city": "Hanimaadhoo",
+  "country": "Maldives"
+ },
+ "EDDV": {
+  "city": "Hannover",
+  "country": "Germany"
+ },
+ "HAJ": {
+  "city": "Hannover",
+  "country": "Germany"
+ },
+ "LKMT": {
+  "city": "Ostrava",
+  "country": "Czechia"
+ },
+ "OSR": {
+  "city": "Ostrava",
+  "country": "Czechia"
+ },
+ "VVCR": {
+  "city": "Nha Trang",
+  "country": "Vietnam"
+ },
+ "CXR": {
+  "city": "Nha Trang",
+  "country": "Vietnam"
+ },
+ "ZSJN": {
+  "city": "Jinan",
+  "country": "China"
+ },
+ "TNA": {
+  "city": "Jinan",
+  "country": "China"
+ },
+ "ZUUU": {
+  "city": "Chengdu",
+  "country": "China"
+ },
+ "CTU": {
+  "city": "Chengdu",
+  "country": "China"
  }
 }
