@@ -516,6 +516,10 @@
   "AIRBUS ACJ319 PREMIUM": {
    "category": "VIP airliner",
    "seats": 50
+  },
+  "FALCON 2000LX EASY": {
+   "category": "Super midsize",
+   "seats": 8
   }
  }
 }

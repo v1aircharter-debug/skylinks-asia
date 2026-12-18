@@ -1,99 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "flights": [
   {
-   "date": "2026-12-17",
-   "from": "UACC",
-   "to": "RKSS",
-   "aircraft": "Global 6000",
-   "seats": 13,
-   "duration_min": 335,
-   "duration_est": true,
-   "price": 55462,
-   "currency": "USD"
-  },
-  {
-   "date": "2026-12-17",
-   "from": "VOML",
-   "to": "OMDW",
-   "aircraft": "Challenger 605",
-   "seats": 11,
-   "duration_min": 200,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "date_end": "2026-12-18",
-   "from": "VAAH",
-   "to": "EGSS",
-   "aircraft": "Global 6000",
-   "seats": 10,
-   "duration_min": 495,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "VCRI",
-   "to": "VHHH",
-   "aircraft": "Global 6000",
-   "seats": 14,
-   "duration_min": 295,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "VRMH",
-   "to": "OMDW",
-   "aircraft": "Challenger 350",
-   "seats": 8,
-   "duration_min": 235,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "LTAI",
-   "to": "LTBA",
-   "aircraft": "Challenger 300",
-   "seats": 8,
-   "duration_min": 60,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "date_end": "2026-12-18",
-   "from": "LTBA",
-   "to": "LDZA",
-   "aircraft": "Hawker 750",
-   "seats": 8,
-   "duration_min": 110,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "date_end": "2026-12-18",
-   "from": "LTBA",
-   "to": "OMDW",
-   "aircraft": "Challenger 604",
-   "seats": 12,
-   "duration_min": 245,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "date_end": "2026-12-19",
    "from": "LTBA",
    "to": "LUKK",
@@ -103,204 +12,6 @@
    "duration_est": true,
    "price": null,
    "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "WSSL",
-   "to": "WMSA",
-   "aircraft": "Challenger 605",
-   "seats": 12,
-   "duration_min": 40,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "WAHH",
-   "to": "WIHH",
-   "aircraft": "Gulfstream G450",
-   "seats": 14,
-   "duration_min": 50,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "RJAA",
-   "to": "VHHH",
-   "aircraft": "Gulfstream G700",
-   "seats": 13,
-   "duration_min": 220,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "RJAA",
-   "to": "KBFI",
-   "aircraft": "Global 8000",
-   "seats": 14,
-   "duration_min": 555,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "RJGG",
-   "to": "ZUUU",
-   "aircraft": "Challenger 605",
-   "seats": 12,
-   "duration_min": 245,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-17",
-   "from": "RJTT",
-   "to": "ZSSS",
-   "aircraft": "Gulfstream G450",
-   "seats": 14,
-   "duration_min": 140,
-   "duration_est": true,
-   "price": 200000,
-   "currency": "CNY"
-  },
-  {
-   "date": "2026-12-17",
-   "from": "ZGSZ",
-   "to": "ZPPP",
-   "aircraft": "Gulfstream G550",
-   "seats": 16,
-   "duration_min": 100,
-   "duration_est": true,
-   "price": 130000,
-   "currency": "CNY"
-  },
-  {
-   "date": "2026-12-17",
-   "from": "ZGGG",
-   "to": "VHHH",
-   "aircraft": "Challenger 605",
-   "seats": 12,
-   "duration_min": 30,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "UCFM",
-   "to": "LSGG",
-   "aircraft": "Global 6000",
-   "seats": 14,
-   "duration_min": 385,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "VRMM",
-   "to": "VABB",
-   "aircraft": "Global 6000",
-   "seats": 14,
-   "duration_min": 135,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OMDW",
-   "to": "OOMS",
-   "aircraft": "Falcon 7X",
-   "seats": 14,
-   "duration_min": 45,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OMDW",
-   "to": "ORBI",
-   "aircraft": "Challenger 605",
-   "seats": 12,
-   "duration_min": 125,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OMAA",
-   "to": "OTBD",
-   "aircraft": "Gulfstream G650ER",
-   "seats": 10,
-   "duration_min": 40,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OMDW",
-   "to": "OKKK",
-   "aircraft": "Global 6000",
-   "seats": 14,
-   "duration_min": 80,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OMDW",
-   "to": "LSGG",
-   "aircraft": "Gulfstream G650ER",
-   "seats": 12,
-   "duration_min": 360,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OEJN",
-   "to": "LSGG",
-   "aircraft": "Airbus ACJ A318 Elite",
-   "seats": 18,
-   "duration_min": 325,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "LTBA",
-   "to": "OMDW",
-   "aircraft": "Hawker 900XP",
-   "seats": 8,
-   "duration_min": 265,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "OERK",
-   "to": "OMDW",
-   "aircraft": "Legacy 650",
-   "seats": 14,
-   "duration_min": 85,
-   "duration_est": true,
-   "price": 13700,
-   "currency": "USD"
   },
   {
    "date": "2026-12-18",
@@ -340,50 +51,6 @@
   },
   {
    "date": "2026-12-18",
-   "from": "VTBD",
-   "to": "VTSP",
-   "aircraft": "Hawker 850XP",
-   "seats": 8,
-   "duration_min": 75,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "VVPQ",
-   "to": "WSSL",
-   "aircraft": "Global 8000",
-   "seats": 14,
-   "duration_min": 90,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "RKSS",
-   "to": "RPLL",
-   "aircraft": "Gulfstream G700",
-   "seats": 13,
-   "duration_min": 200,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "RJCC",
-   "to": "ZBAD",
-   "aircraft": "Gulfstream G450",
-   "seats": 14,
-   "duration_min": 165,
-   "duration_est": true,
-   "price": 190000,
-   "currency": "CNY"
-  },
-  {
-   "date": "2026-12-18",
    "date_end": "2026-12-22",
    "from": "ZBAD",
    "to": "KSFO",
@@ -393,28 +60,6 @@
    "duration_est": true,
    "price": null,
    "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "VHHH",
-   "to": "VTBD",
-   "aircraft": "Hawker 850XP",
-   "seats": 8,
-   "duration_min": 155,
-   "duration_est": true,
-   "price": null,
-   "currency": null
-  },
-  {
-   "date": "2026-12-18",
-   "from": "ZJSY",
-   "to": "ZSSS",
-   "aircraft": "Challenger 850",
-   "seats": 14,
-   "duration_min": 160,
-   "duration_est": true,
-   "price": 120000,
-   "currency": "CNY"
   },
   {
    "date": "2026-12-19",
@@ -570,6 +215,17 @@
    "duration_est": true,
    "price": null,
    "currency": null
+  },
+  {
+   "date": "2026-12-19",
+   "from": "OMDW",
+   "to": "OERK",
+   "aircraft": "Global Express XRS",
+   "seats": 10,
+   "duration_min": 80,
+   "duration_est": true,
+   "price": 21296,
+   "currency": "USD"
   },
   {
    "date": "2026-12-19",
@@ -810,6 +466,17 @@
   },
   {
    "date": "2026-12-21",
+   "from": "VABB",
+   "to": "OMDW",
+   "aircraft": "Falcon 2000EX",
+   "seats": 9,
+   "duration_min": 165,
+   "duration_est": true,
+   "price": 33450,
+   "currency": "USD"
+  },
+  {
+   "date": "2026-12-21",
    "date_end": "2026-12-24",
    "from": "VRDA",
    "to": "LSZH",
@@ -1047,6 +714,17 @@
   },
   {
    "date": "2026-12-22",
+   "from": "VRDA",
+   "to": "VABB",
+   "aircraft": "Global Express XRS",
+   "seats": 13,
+   "duration_min": 125,
+   "duration_est": true,
+   "price": 34397,
+   "currency": "EUR"
+  },
+  {
+   "date": "2026-12-22",
    "from": "OMDW",
    "to": "LCLK",
    "aircraft": "Falcon 900LX",
@@ -1063,6 +741,17 @@
    "aircraft": "Legacy 500",
    "seats": 10,
    "duration_min": 65,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-22",
+   "from": "OMDW",
+   "to": "EDDM",
+   "aircraft": "Falcon 2000LX EASy",
+   "seats": 8,
+   "duration_min": 370,
    "duration_est": true,
    "price": null,
    "currency": null
@@ -1407,17 +1096,6 @@
   },
   {
    "date": "2026-12-26",
-   "from": "LTBA",
-   "to": "LFMN",
-   "aircraft": "Gulfstream G550",
-   "seats": 14,
-   "duration_min": 145,
-   "duration_est": true,
-   "price": 23000,
-   "currency": "EUR"
-  },
-  {
-   "date": "2026-12-26",
    "from": "WMKL",
    "to": "VTBD",
    "aircraft": "Gulfstream GV",
@@ -1506,6 +1184,74 @@
    "duration_est": true,
    "price": 45000,
    "currency": "USD"
+  },
+  {
+   "date": "2026-12-28",
+   "from": "VRMM",
+   "to": "VIDP",
+   "aircraft": "Gulfstream G650ER",
+   "seats": 13,
+   "duration_min": 210,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-28",
+   "from": "VRDA",
+   "to": "OMDW",
+   "aircraft": "Gulfstream G280",
+   "seats": 9,
+   "duration_min": 240,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-28",
+   "from": "OMDW",
+   "to": "OBBI",
+   "aircraft": "Challenger 605",
+   "seats": 12,
+   "duration_min": 55,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-28",
+   "from": "WMKJ",
+   "to": "WIHH",
+   "aircraft": "Challenger 850",
+   "seats": 15,
+   "duration_min": 90,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-28",
+   "date_end": "2026-12-30",
+   "from": "RJTT",
+   "to": "VVTS",
+   "aircraft": "Gulfstream G450",
+   "seats": 14,
+   "duration_min": 320,
+   "duration_est": true,
+   "price": null,
+   "currency": null
+  },
+  {
+   "date": "2026-12-28",
+   "date_end": "2026-12-29",
+   "from": "ZSSS",
+   "to": "ZBAD",
+   "aircraft": "Gulfstream G450",
+   "seats": 14,
+   "duration_min": 95,
+   "duration_est": true,
+   "price": 150000,
+   "currency": "CNY"
   }
  ]
 }

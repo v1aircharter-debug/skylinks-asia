@@ -2306,5 +2306,13 @@
  "CTU": {
   "city": "Chengdu",
   "country": "China"
+ },
+ "WMKJ": {
+  "city": "Johor Bahru",
+  "country": "Malaysia"
+ },
+ "JHB": {
+  "city": "Johor Bahru",
+  "country": "Malaysia"
  }
 }
