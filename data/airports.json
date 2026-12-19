@@ -1953,11 +1953,11 @@
  },
  "LTAN": {
   "city": "Konya",
-  "country": "Turkey"
+  "country": "Türkiye"
  },
  "KYA": {
   "city": "Konya",
-  "country": "Turkey"
+  "country": "Türkiye"
  },
  "LEMG": {
   "city": "Malaga",
@@ -2113,11 +2113,11 @@
  },
  "LTFD": {
   "city": "Edremit",
-  "country": "Turkey"
+  "country": "Türkiye"
  },
  "EDO": {
   "city": "Edremit",
-  "country": "Turkey"
+  "country": "Türkiye"
  },
  "EPLB": {
   "city": "Lublin",
@@ -2314,5 +2314,77 @@
  "JHB": {
   "city": "Johor Bahru",
   "country": "Malaysia"
+ },
+ "EGNM": {
+  "city": "Leeds",
+  "country": "United Kingdom"
+ },
+ "LBA": {
+  "city": "Leeds",
+  "country": "United Kingdom"
+ },
+ "LTDA": {
+  "city": "Hatay",
+  "country": "Türkiye"
+ },
+ "HTY": {
+  "city": "Hatay",
+  "country": "Türkiye"
+ },
+ "EPKT": {
+  "city": "Katowice",
+  "country": "Poland"
+ },
+ "KTW": {
+  "city": "Katowice",
+  "country": "Poland"
+ },
+ "LTCE": {
+  "city": "Erzurum",
+  "country": "Türkiye"
+ },
+ "ERZ": {
+  "city": "Erzurum",
+  "country": "Türkiye"
+ },
+ "WAHQ": {
+  "city": "Solo",
+  "country": "Indonesia"
+ },
+ "SOC": {
+  "city": "Solo",
+  "country": "Indonesia"
+ },
+ "YPDN": {
+  "city": "Darwin",
+  "country": "Australia"
+ },
+ "DRW": {
+  "city": "Darwin",
+  "country": "Australia"
+ },
+ "VTPH": {
+  "city": "Hua Hin",
+  "country": "Thailand"
+ },
+ "HHQ": {
+  "city": "Hua Hin",
+  "country": "Thailand"
+ },
+ "ZSQD": {
+  "city": "Qingdao",
+  "country": "China"
+ },
+ "TAO": {
+  "city": "Qingdao",
+  "country": "China"
+ },
+ "RJNT": {
+  "city": "Toyama",
+  "country": "Japan"
+ },
+ "TOY": {
+  "city": "Toyama",
+  "country": "Japan"
  }
 }
