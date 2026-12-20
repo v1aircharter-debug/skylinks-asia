@@ -143,7 +143,8 @@
     "empty-leg-middle-east-guide.html",
     "empty-leg-asia-guide.html",
     "empty-legs.html",
-    "empty-legs-zurich-ski-season.html"
+    "empty-legs-zurich-ski-season.html",
+    "empty-legs-london-guide.html"
    ]
   },
   "empty-leg-flights-explained.html": {
@@ -151,7 +152,8 @@
     "empty-leg-flights-hong-kong-price-guide.html",
     "empty-leg-flights-japan-korea.html",
     "dubai-europe-empty-legs-december-availability.html",
-    "empty-legs-zurich-ski-season.html"
+    "empty-legs-zurich-ski-season.html",
+    "empty-legs-london-guide.html"
    ]
   },
   "empty-leg-flights-singapore-price-guide.html": {
@@ -582,7 +584,8 @@
     "dubai-europe-empty-legs-december-availability.html",
     "empty-leg-flights-explained.html",
     "empty-leg-alerts.html",
-    "group-charter-ski-season-guide.html"
+    "group-charter-ski-season-guide.html",
+    "empty-legs-london-guide.html"
    ]
   },
   "group-charter-ski-season-guide.html": {
@@ -591,6 +594,14 @@
     "group-charter-flights-moving-200-passengers.html",
     "empty-legs-zurich-ski-season.html",
     "group-corporate.html"
+   ]
+  },
+  "empty-legs-london-guide.html": {
+   "links": [
+    "empty-leg-flights-dubai-europe.html",
+    "empty-legs-zurich-ski-season.html",
+    "empty-leg-flights-explained.html",
+    "empty-leg-alerts.html"
    ]
   }
  }

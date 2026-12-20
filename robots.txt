@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.skylinks.asia/sitemap.xml
+Sitemap: https://www.skylinks.asia/sitemap_index.xml
