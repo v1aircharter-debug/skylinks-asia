@@ -2386,5 +2386,29 @@
  "TOY": {
   "city": "Toyama",
   "country": "Japan"
+ },
+ "ZSJU": {
+  "city": "Quzhou",
+  "country": "China"
+ },
+ "JUZ": {
+  "city": "Quzhou",
+  "country": "China"
+ },
+ "VTCT": {
+  "city": "Chiang Rai",
+  "country": "Thailand"
+ },
+ "CEI": {
+  "city": "Chiang Rai",
+  "country": "Thailand"
+ },
+ "FMNN": {
+  "city": "Nosy Be",
+  "country": "Madagascar"
+ },
+ "NOS": {
+  "city": "Nosy Be",
+  "country": "Madagascar"
  }
 }
