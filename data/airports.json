@@ -2410,5 +2410,37 @@
  "NOS": {
   "city": "Nosy Be",
   "country": "Madagascar"
+ },
+ "VVCS": {
+  "city": "Con Dao",
+  "country": "Vietnam"
+ },
+ "VCS": {
+  "city": "Con Dao",
+  "country": "Vietnam"
+ },
+ "ZUCK": {
+  "city": "Chongqing",
+  "country": "China"
+ },
+ "CKG": {
+  "city": "Chongqing",
+  "country": "China"
+ },
+ "LGPZ": {
+  "city": "Preveza",
+  "country": "Greece"
+ },
+ "PVK": {
+  "city": "Preveza",
+  "country": "Greece"
+ },
+ "LIPB": {
+  "city": "Bolzano",
+  "country": "Italy"
+ },
+ "BZO": {
+  "city": "Bolzano",
+  "country": "Italy"
  }
 }
