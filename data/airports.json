@@ -2442,5 +2442,21 @@
  "BZO": {
   "city": "Bolzano",
   "country": "Italy"
+ },
+ "ZGBH": {
+  "city": "Beihai",
+  "country": "China"
+ },
+ "BHY": {
+  "city": "Beihai",
+  "country": "China"
+ },
+ "HLLB": {
+  "city": "Benghazi",
+  "country": "Libya"
+ },
+ "BEN": {
+  "city": "Benghazi",
+  "country": "Libya"
  }
 }
