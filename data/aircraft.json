@@ -520,6 +520,10 @@
   "FALCON 2000LX EASY": {
    "category": "Super midsize",
    "seats": 8
+  },
+  "CitationJet": {
+   "category": "Light",
+   "seats": 5
   }
  }
 }
