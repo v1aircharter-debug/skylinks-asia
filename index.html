@@ -51,7 +51,9 @@
     .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
     .gradient-text { background: linear-gradient(135deg, #14b8a6, #5eead4, #14b8a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
     .gold-gradient-text { background: linear-gradient(135deg, #D9C89F, #FFFFFF, #C8B283); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-    .hero-bg { background: linear-gradient(135deg, rgba(10,15,26,0.8) 0%, rgba(10,15,26,0.5) 50%, rgba(10,15,26,0.8) 100%); }
+    .hero-bg { background: radial-gradient(ellipse 60% 55% at 50% 45%, rgba(10,15,26,0.55) 0%, rgba(10,15,26,0.25) 60%, rgba(10,15,26,0.1) 100%); }
+    .hero-text-shadow { text-shadow: 0 2px 12px rgba(10,15,26,0.85); }
+    .hero-text-shadow .gradient-text { text-shadow: none; filter: drop-shadow(0 2px 10px rgba(10,15,26,0.9)); }
     .card-hover { transition: all 0.5s cubic-bezier(0.4,0,0.2,1); }
     .card-hover:hover { border-color: rgba(20,184,166,0.3); transform: translateY(-4px); }
     .teal-glow { box-shadow: 0 0 20px rgba(20,184,166,0.15); }
@@ -69,7 +71,7 @@
     .dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(10px); transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s; }
     .dropdown:hover .dropdown-menu, .dropdown:focus-within .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
     input[type="date"] { color-scheme: dark; }
-    .hero-img-blur { filter: none !important; opacity: 0.8 !important; }
+    .hero-img-blur { filter: none !important; opacity: 1 !important; }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4KQLDXBT24"></script>
   <script>
@@ -91,6 +93,7 @@
     "areaServed": [
       { "@type": "Continent", "name": "Asia" },
       { "@type": "Continent", "name": "Africa" },
+      { "@type": "Continent", "name": "Europe" },
       { "@type": "Place", "name": "Middle East" }
     ],
     "contactPoint": [{
@@ -98,7 +101,7 @@
       "telephone": "+92-309-777-8000",
       "email": "charter@skylinks.asia",
       "contactType": "charter desk",
-      "areaServed": ["Asia", "Middle East", "Africa"],
+      "areaServed": ["Asia", "Middle East", "Africa", "Europe"],
       "availableLanguage": "English",
       "hoursAvailable": {
         "@type": "OpeningHoursSpecification",
@@ -231,16 +234,16 @@
     <div class="absolute inset-0 z-0 overflow-hidden">
       <img src="hero-images/home-page.webp" alt="Cargo freighter, widebody airliner and private jet on an airport apron at dusk" width="1920" height="1080" class="w-full h-full object-cover hero-img-blur" fetchpriority="high" />
       <div class="absolute inset-0 hero-bg"></div>
-      <div class="absolute inset-0" style="background: linear-gradient(to top, #0a0f1a, rgba(10,15,26,0.4), rgba(10,15,26,0.3));"></div>
+      <div class="absolute inset-0" style="background: linear-gradient(to top, #0a0f1a 0%, rgba(10,15,26,0.15) 35%, rgba(10,15,26,0) 60%, rgba(10,15,26,0.35) 100%);"></div>
     </div>
-    <div class="relative z-10 max-w-4xl mx-auto text-center px-6 w-full">
+    <div class="relative z-10 max-w-4xl mx-auto text-center px-6 w-full hero-text-shadow">
       <div class="animate-fade-in-up">
         <span class="inline-block bg-teal-500/10 border border-teal-500/30 text-teal-500 px-4 py-1 rounded-full text-xs md:text-sm font-semibold mb-6">Private Jet, Empty Leg &amp; Commercial Charter &mdash; Asia &middot; Middle East &middot; Africa &middot; Europe</span>
       </div>
       <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-normal leading-tight tracking-tight animate-fade-in-up text-white">
         Charter Flights.<br><span class="gradient-text">Any Time. Anywhere.</span>
       </h1>
-      <p class="text-base md:text-lg font-light leading-relaxed text-gray-300 mt-8 max-w-2xl mx-auto animate-fade-in-up">
+      <p class="text-base md:text-lg font-normal leading-relaxed text-gray-100 mt-8 max-w-2xl mx-auto animate-fade-in-up">
         Private jets, empty legs, passenger airliners and cargo freighters from 20+ licensed operators across Asia, the Middle East, Africa, Europe and beyond. Skylinks Asia Aviation arranges private jet charter, discounted empty-leg and repositioning flights, Hajj and Umrah pilgrim charters, ACMI wet leases and time-critical air cargo from one 24/7 charter desk, and typically returns aircraft options within 2&ndash;4 hours.
       </p>
       <div class="animate-fade-in-up flex flex-col sm:flex-row justify-center gap-4 mt-10">
@@ -257,7 +260,7 @@
   <section class="border-y border-navy-800 bg-navy-900">
     <div class="max-w-4xl mx-auto px-6 py-10 fade-in">
       <p class="text-sm md:text-base font-light leading-relaxed text-gray-300">
-        <strong class="text-white font-semibold">Quick Summary:</strong> Skylinks Asia Aviation is an aircraft charter broker for private jet charter, empty-leg flights, and commercial passenger and cargo charters across Asia, the Middle East, Africa and Europe. We source aircraft from 20+ licensed operators, from light and heavy business jets to regional turboprops and widebody freighters, for VIP and corporate travel, Hajj and Umrah pilgrim charters, ACMI wet leases, oil &amp; gas crew rotations, humanitarian relief cargo and time-critical freight. Every day we curate live empty legs and repositioning flights from operator listings, usually 25% to 75% below a full charter, with prices shown wherever the operator publishes them. The 24/7 charter desk typically returns aircraft options within 2&ndash;4 hours and can have aircraft airborne within 6&ndash;12 hours for urgent requests. Skylinks does not own or operate aircraft &mdash; we source, arrange, and coordinate on your behalf, with overflight permits, landing slots, and ground handling included, and you pay the operator directly.
+        <strong class="text-white font-semibold">Quick Summary:</strong> Skylinks Asia Aviation is an aircraft charter broker for private jet charter, empty-leg flights, and commercial passenger and cargo charters across Asia, the Middle East, Africa and Europe. We source aircraft from 20+ licensed operators, from light and heavy business jets to regional turboprops and widebody freighters, for VIP and corporate travel, Hajj and Umrah pilgrim charters, ACMI wet leases, oil &amp; gas crew rotations, humanitarian relief cargo and time-critical freight. Every day we curate live empty legs and repositioning flights from operator listings, usually 25% to 75% below a full charter, with prices shown wherever the operator publishes them. The 24/7 charter desk typically returns aircraft options within 2&ndash;4 hours and can have aircraft airborne within 6&ndash;12 hours for urgent requests. Skylinks does not own or operate aircraft &mdash; we source, arrange, and coordinate on your behalf, with overflight permits, landing slots, and ground handling included. <strong class="text-white font-semibold">As a broker, Skylinks Asia Aviation does not handle charter payments. The charterer pays the aircraft operator directly.</strong>
       </p>
     </div>
   </section>
@@ -266,7 +269,7 @@
     <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
       <div class="text-center fade-in"><div class="text-3xl md:text-4xl font-display text-white">50+</div><div class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mt-2">Aircraft on Request</div></div>
       <div class="text-center fade-in"><div class="text-3xl md:text-4xl font-display text-white">20+</div><div class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mt-2">Licensed Operators</div></div>
-      <div class="text-center fade-in"><div class="text-3xl md:text-4xl font-display text-white">3</div><div class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mt-2">Continents Served</div></div>
+      <div class="text-center fade-in"><div class="text-3xl md:text-4xl font-display text-white">4</div><div class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mt-2">Regions Served</div></div>
       <div class="text-center fade-in"><div class="text-3xl md:text-4xl font-display text-white">24/7</div><div class="text-xs font-semibold tracking-[0.2em] uppercase text-gray-500 mt-2">Charter Desk</div></div>
     </div>
   </section>
@@ -736,7 +739,7 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-16 fade-in">
         <span class="text-xs font-semibold tracking-[0.3em] uppercase text-teal-500">Regions We Cover</span>
-        <h2 class="text-3xl md:text-4xl font-display tracking-tight mt-4 text-white">Charter Flights Across Three Continents</h2>
+        <h2 class="text-3xl md:text-4xl font-display tracking-tight mt-4 text-white">Charter Flights Across Asia, the Middle East, Africa and Europe</h2>
       </div>
       <div class="grid md:grid-cols-3 gap-8">
         <div class="card-hover border border-navy-700 bg-navy-800 p-8 fade-in">
