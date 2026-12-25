@@ -48,7 +48,7 @@
        }
       }
      ],
-     "limit": 40
+     "limit": 100
     }
    ],
    "itemlist": {
@@ -101,7 +101,7 @@
        }
       }
      ],
-     "limit": 40
+     "limit": 100
     }
    ],
    "itemlist": {
@@ -148,7 +148,7 @@
    "label": "Riyadh hub",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -183,7 +183,7 @@
    "label": "Doha hub",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -218,7 +218,7 @@
    "label": "Istanbul hub",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -253,7 +253,7 @@
    "label": "Jeddah hub",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -288,7 +288,7 @@
    "label": "Dubai ↔ London",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -333,7 +333,7 @@
    "label": "Dubai ↔ Riyadh",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -373,7 +373,7 @@
    "label": "Riyadh ↔ Jeddah",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -413,7 +413,7 @@
    "label": "Istanbul ↔ Ankara",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -453,7 +453,7 @@
    "label": "Istanbul ↔ Moscow",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -493,7 +493,7 @@
    "label": "Türkiye leisure (Bodrum, Dalaman)",
    "style": {
     "card_class": "card-hover",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "#notify"
    },
@@ -530,7 +530,7 @@
    "label": "Hong Kong",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -553,7 +553,7 @@
    "label": "Singapore",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -576,7 +576,7 @@
    "label": "Tokyo",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -599,7 +599,7 @@
    "label": "Shanghai",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -622,7 +622,7 @@
    "label": "Hong Kong ↔ Singapore",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -662,7 +662,7 @@
    "label": "Shanghai ↔ Hong Kong",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -702,7 +702,7 @@
    "label": "Singapore ↔ Bali",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },
@@ -742,7 +742,7 @@
    "label": "Tokyo ↔ Seoul",
    "style": {
     "card_class": "",
-    "show_price": false,
+    "show_price": true,
     "quote_prefix": "private-jet-quote.html",
     "empty_href": "empty-leg-alerts.html"
    },

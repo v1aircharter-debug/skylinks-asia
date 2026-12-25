@@ -2458,5 +2458,45 @@
  "BEN": {
   "city": "Benghazi",
   "country": "Libya"
+ },
+ "VDTI": {
+  "city": "Phnom Penh",
+  "country": "Cambodia"
+ },
+ "KTI": {
+  "city": "Phnom Penh",
+  "country": "Cambodia"
+ },
+ "UAII": {
+  "city": "Shymkent",
+  "country": "Kazakhstan"
+ },
+ "CIT": {
+  "city": "Shymkent",
+  "country": "Kazakhstan"
+ },
+ "LRBS": {
+  "city": "Bucharest",
+  "country": "Romania"
+ },
+ "BBU": {
+  "city": "Bucharest",
+  "country": "Romania"
+ },
+ "LOWI": {
+  "city": "Innsbruck",
+  "country": "Austria"
+ },
+ "INN": {
+  "city": "Innsbruck",
+  "country": "Austria"
+ },
+ "LJLJ": {
+  "city": "Ljubljana",
+  "country": "Slovenia"
+ },
+ "LJU": {
+  "city": "Ljubljana",
+  "country": "Slovenia"
  }
 }
