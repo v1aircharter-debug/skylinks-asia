@@ -777,6 +777,52 @@
      ]
     }
    ]
+  },
+  "maldives-empty-legs.html": {
+   "label": "Maldives",
+   "style": {
+    "card_class": "",
+    "show_price": true,
+    "quote_prefix": "private-jet-quote.html",
+    "empty_href": "empty-leg-alerts.html"
+   },
+   "slots": [
+    {
+     "id": "main",
+     "rules": [
+      {
+       "any": {
+        "country": [
+         "Maldives"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "bangkok-empty-legs.html": {
+   "label": "Bangkok",
+   "style": {
+    "card_class": "",
+    "show_price": true,
+    "quote_prefix": "private-jet-quote.html",
+    "empty_href": "empty-leg-alerts.html"
+   },
+   "slots": [
+    {
+     "id": "main",
+     "rules": [
+      {
+       "any": {
+        "country": [
+         "Thailand"
+        ]
+       }
+      }
+     ]
+    }
+   ]
   }
  }
 }

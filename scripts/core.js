@@ -177,7 +177,7 @@
         (style && style.show_duration && api.duration(f)) ? '    <div>\n      <p class="text-gray-500 text-[10px] uppercase tracking-wider">Est. Flight Time</p>\n      <p class="text-gray-300 text-sm">' + esc(fmtDuration(api.duration(f))) + '</p>\n    </div>' : null,
         '  </div>',
         '  ' + footer.replace(/\n$/, '').split('\n').join('\n  '),
-        '    <a href="' + api.quoteUrl(f, style && style.quote_prefix) + '" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now \u2192</a>',
+        '    <a href="' + api.quoteUrl(f, style && style.quote_prefix) + '" rel="nofollow" class="text-[#C8B283] text-xs font-semibold hover:underline">Enquire Now \u2192</a>',
         '  </div>',
         '</div>'
       ];
