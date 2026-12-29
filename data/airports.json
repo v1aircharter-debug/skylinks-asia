@@ -2498,5 +2498,13 @@
  "LJU": {
   "city": "Ljubljana",
   "country": "Slovenia"
+ },
+ "PHNL": {
+  "city": "Honolulu",
+  "country": "United States"
+ },
+ "HNL": {
+  "city": "Honolulu",
+  "country": "United States"
  }
 }
