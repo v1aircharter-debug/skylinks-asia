@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ACMI vs Dry Lease: Which is Right? | Skylinks Asia</title>
-  <meta name="description" content="A comprehensive comparison of ACMI wet lease vs dry lease for airlines. Understand the financial, operational, and regulatory differences to choose the right leasing model.">
-  <meta name="keywords" content="ACMI vs dry lease, wet lease vs dry lease, aircraft leasing guide, airline CapEx vs OpEx, AOC leasing requirements">
+  <title>ACMI vs Dry Lease: Costs, Control and When to Use Each | Skylinks Asia</title>
+  <meta name="description" content="ACMI wet lease vs dry lease: who supplies crew and maintenance, how each is priced and recorded, approval times, and when to use each in 2027.">
+  <meta name="keywords" content="ACMI vs dry lease, wet lease vs dry lease, damp lease, block hour rate, IFRS 16 aircraft lease, AOC leasing requirements">
   <link rel="canonical" href="https://www.skylinks.asia/acmi-vs-dry-lease.html">
   
   <!-- SEO & Social -->
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
-  <meta property="og:title" content="ACMI vs Dry Lease: Which is Right?">
-  <meta property="og:description" content="A comprehensive comparison of ACMI wet lease vs dry lease for airlines. Understand the financial, operational, and regulatory differences.">
+  <meta property="og:title" content="ACMI vs Dry Lease: Costs, Control and When to Use Each">
+  <meta property="og:description" content="ACMI wet lease vs dry lease: who supplies crew and maintenance, how each is priced and recorded, approval times, and when to use each in 2027.">
   <meta property="og:image" content="https://www.skylinks.asia/hero-images/acmi-vs-dry-lease.webp">
   <meta property="og:url" content="https://www.skylinks.asia/acmi-vs-dry-lease.html">
   <meta property="og:type" content="article">
@@ -79,85 +80,267 @@
     .teal-glow { box-shadow: 0 0 20px rgba(20,184,166,0.15); }
     .hero-bg { background: linear-gradient(135deg, rgba(10,15,26,0.8) 0%, rgba(10,15,26,0.5) 50%, rgba(10,15,26,0.8) 100%); }
     .gradient-text { background: linear-gradient(135deg, #14b8a6, #5eead4, #14b8a6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+      .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.3s ease; }
+    .faq-item.open .faq-answer { max-height: 600px; padding-top: 16px; padding-bottom: 16px; }
+    .faq-item .faq-chevron { transition: transform 0.3s ease; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
   </style>
   <!-- Zero Blur Rule -->
   <style>.hero-img-blur { filter: none !important; opacity: 0.8 !important; }</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ACMI vs Dry Lease: Costs, Control and When to Use Each",
+  "description": "ACMI wet lease vs dry lease: who supplies crew and maintenance, how each is priced and recorded, approval times, and when to use each in 2027.",
+  "image": "https://www.skylinks.asia/hero-images/acmi-vs-dry-lease.webp",
+  "datePublished": "2024-08-01",
+  "dateModified": "2026-12-29",
+  "author": {
+    "@type": "Organization",
+    "name": "Skylinks Asia Aviation",
+    "url": "https://www.skylinks.asia/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Skylinks Asia Aviation",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.skylinks.asia/favicon-192x192.png"
+    }
+  },
+  "mainEntityOfPage": "https://www.skylinks.asia/acmi-vs-dry-lease.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.skylinks.asia/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ACMI Wet Lease",
+      "item": "https://www.skylinks.asia/acmi-wet-lease.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ACMI vs Dry Lease",
+      "item": "https://www.skylinks.asia/acmi-vs-dry-lease.html"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between an ACMI wet lease and a dry lease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In a dry lease the lessor supplies only the aircraft, and the lessee adds it to its own Air Operator Certificate and provides crew, maintenance and insurance. In an ACMI wet lease the lessor supplies the aircraft, crew, maintenance and insurance, and the aircraft stays on the lessor\u2019s AOC under the lessor\u2019s operational control."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does ACMI stand for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ACMI stands for Aircraft, Crew, Maintenance and Insurance. These four items are what the lessor provides and prices into one rate per block hour. Fuel, airport fees, ground handling, navigation charges and catering normally stay with the lessee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is each lease priced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An ACMI wet lease is priced per block hour, usually with a guaranteed minimum number of hours per month. A dry lease is priced as a fixed monthly rent for the aircraft, plus maintenance reserves paid per flight hour or cycle, and the lessee pays its own crew, maintenance and insurance on top."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does each type of lease usually run?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ACMI wet leases are short: from a few weeks to a season, and rarely more than a year. Dry leases are long commitments, usually several years and often 6 to 12 years for a new aircraft. Some regulators also cap how long a foreign wet-leased aircraft may be used."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which costs less per block hour?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Over a long period a dry lease usually costs less per block hour, because the lessee pays only for the asset and runs its own operation. An ACMI rate is higher because it includes crew, maintenance, insurance and the lessor\u2019s margin, but it avoids set-up cost and long commitments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do leases appear on the lessee\u2019s balance sheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under IFRS 16, most leases longer than 12 months are recorded on the lessee\u2019s balance sheet, which applies to typical dry leases. A short ACMI arrangement is often treated as a service contract rather than a lease, because the lessor keeps control of the aircraft. The treatment depends on the contract, so the lessee\u2019s auditors decide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How quickly can an ACMI aircraft start flying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An ACMI aircraft can often start within days to a few weeks, because it flies on the lessor\u2019s existing AOC. The authorities of the lessee\u2019s state, and sometimes of the destination states, still need to approve the wet lease, so the timeline depends on the countries involved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a damp lease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A damp lease sits between the two. The lessor supplies the aircraft, flight crew, maintenance and insurance, while the lessee supplies its own cabin crew. It is common when a lessee wants its own service standard and brand on board."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a lessee choose ACMI over a dry lease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ACMI suits short, urgent or seasonal needs: Hajj and summer peaks, an aircraft on the ground for repairs, testing a new route, or covering the gap until a dry-leased or new aircraft arrives. A dry lease suits long-term fleet growth when the lessee already has the crews, training and maintenance set-up for that type."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Skylinks Asia help with ACMI and dry leases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Skylinks Asia is a broker. We source ACMI and lease capacity from licensed operators and lessors, compare offers, and help with block-hour terms and permits. We do not own or operate aircraft. Our broker fee is agreed upfront and shown on the quote, and payment goes directly to the operator or lessor under its contract terms."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body class="bg-navy-950 text-gray-300 overflow-x-hidden">
 
   <!-- Header / Navigation -->
   <header class="fixed top-0 left-0 w-full z-50 bg-navy-950/80 backdrop-blur-md border-b border-navy-800">
-      <!-- Top Contact Bar -->
-      <div class="hidden md:block bg-navy-900 border-b border-navy-800 text-xs text-gray-400">
-          <div class="container mx-auto px-6 py-2 flex justify-end items-center space-x-6">
-              <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
-                  <iconify-icon icon="lucide:message-circle" class="text-teal-500"></iconify-icon>
-                  <span>WhatsApp: +92 320 5487700</span>
-              </a>
-              <a href="mailto:charter@skylinks.asia" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
-                  <iconify-icon icon="lucide:mail" class="text-teal-500"></iconify-icon>
-                  <span>charter@skylinks.asia</span>
-              </a>
-          </div>
+    <div class="hidden md:block bg-navy-900 border-b border-navy-800 text-xs text-gray-400">
+      <div class="container mx-auto px-6 py-2 flex justify-end items-center space-x-6">
+        <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
+          <iconify-icon icon="lucide:message-circle" class="text-teal-500"></iconify-icon>
+          <span>WhatsApp: +92 320 5487700</span>
+        </a>
+        <a href="mailto:charter@skylinks.asia" class="flex items-center gap-2 hover:text-teal-500 transition-colors">
+          <iconify-icon icon="lucide:mail" class="text-teal-500"></iconify-icon>
+          <span>charter@skylinks.asia</span>
+        </a>
       </div>
-
-      <nav class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
-          <a href="index.html" class="flex items-center gap-3">
-              <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
-                  <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
-              </div>
-              <div class="flex flex-col leading-none">
-                  <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
-                  <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
-              </div>
-          </a>
-          
-          <ul class="hidden lg:flex items-center space-x-8">
-              <li><a href="index.html#services" class="hover:text-teal-500 transition-colors text-sm">Services</a></li>
-              <li><a href="fleet.html" class="text-teal-500 font-semibold text-sm">Fleet</a></li>
-              <li><a href="index.html#how-it-works" class="hover:text-teal-500 transition-colors text-sm">How It Works</a></li>
-              <li><a href="about.html" class="hover:text-teal-500 transition-colors text-sm">About</a></li>
-              <li><a href="index.html#faq" class="hover:text-teal-500 transition-colors text-sm">FAQ</a></li>
-              <li><a href="contact.html#contact-form" class="bg-teal-500 hover:bg-teal-600 text-white px-5 py-2 rounded-lg font-semibold transition-colors text-sm">Get a Quote</a></li>
-          </ul>
-
-          <button id="menu-toggle" class="lg:hidden text-white text-2xl">
-              <iconify-icon icon="lucide:menu" class="text-2xl"></iconify-icon>
+    </div>
+    <nav class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
+          <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
+          <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
+        </div>
+      </a>
+      <ul class="hidden lg:flex items-center space-x-8">
+        <li><a href="index.html#services" class="hover:text-teal-500 transition-colors text-sm">Services</a></li>
+        <li><a href="fleet.html" class="text-teal-500 font-semibold text-sm">Fleet</a></li>
+        <li><a href="index.html#how-it-works" class="hover:text-teal-500 transition-colors text-sm">How It Works</a></li>
+        <li><a href="about.html" class="hover:text-teal-500 transition-colors text-sm">About</a></li>
+        <li><a href="index.html#faq" class="hover:text-teal-500 transition-colors text-sm">FAQ</a></li>
+        <li class="relative dropdown">
+          <button class="text-[#C8B283] hover:text-[#D9C89F] transition-colors text-sm flex items-center gap-1">
+            Private Jets
+            <iconify-icon icon="lucide:chevron-down" class="text-xs mt-0.5"></iconify-icon>
           </button>
-      </nav>
-
-      <div id="mobile-menu" class="lg:hidden fixed top-[68px] left-0 w-full h-screen bg-navy-900 transform translate-x-full z-40">
-          <ul class="flex flex-col items-center justify-center h-full space-y-8 text-xl">
-              <li><a href="index.html#services" class="hover:text-teal-500">Services</a></li>
-              <li><a href="fleet.html" class="text-teal-500 font-semibold">Fleet</a></li>
-              <li><a href="index.html#how-it-works" class="hover:text-teal-500">How It Works</a></li>
-              <li><a href="about.html" class="hover:text-teal-500">About</a></li>
-              <li><a href="index.html#faq" class="hover:text-teal-500">FAQ</a></li>
-              <li><a href="contact.html#contact-form" class="bg-teal-500 text-white px-8 py-4 w-full text-center sm:w-auto">Get a Quote</a></li>
-          </ul>
-      </div>
+          <div class="dropdown-menu absolute left-1/2 -translate-x-1/2 mt-2 w-64 bg-black border border-[#C8B283]/40 shadow-2xl py-2 z-50">
+            <div class="absolute -top-px left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#C8B283] to-transparent"></div>
+            <a href="private-jet-charter.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:plane-tilt-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Charter
+            </a>
+            <a href="empty-legs.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:currency-circle-dollar-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Empty Leg Flights
+            </a>
+            <a href="private-jet-fleet.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:airplane-takeoff-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Fleet
+            </a>
+            <a href="private-jet-quote.html" class="flex items-center gap-3 px-4 py-3 text-sm text-gray-300 hover:bg-[#C8B283]/10 hover:text-[#D9C89F] transition-colors">
+              <iconify-icon icon="ph:file-text-duotone" class="text-[#C8B283] text-lg"></iconify-icon>
+              Private Jet Quote
+            </a>
+            <div class="mt-2 pt-2 border-t border-[#C8B283]/20 px-4">
+              <span class="text-[10px] font-semibold tracking-[0.2em] uppercase text-teal-500">Regional Empty Legs</span>
+              <a href="empty-legs-middle-east.html" class="block py-1 text-sm text-gray-400 hover:text-teal-500 transition-colors">Empty Legs Middle East</a>
+              <a href="empty-legs-asia.html" class="block py-1 text-sm text-gray-400 hover:text-teal-500 transition-colors">Empty Legs Asia</a>
+            </div>
+          </div>
+        </li>
+        <li><a href="contact.html#contact-form" class="bg-teal-500 hover:bg-teal-600 text-white px-5 py-2 rounded-lg font-semibold transition-colors text-sm">Get a Quote</a></li>
+      </ul>
+      <button id="menu-toggle" class="lg:hidden text-white text-2xl z-[70]" aria-label="Open mobile menu">
+        <iconify-icon icon="lucide:menu" class="text-2xl"></iconify-icon>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="lg:hidden fixed top-[68px] left-0 w-full h-screen bg-navy-900 transform translate-x-full z-[60] overflow-y-auto pb-10">
+      <ul class="flex flex-col items-center justify-center h-full space-y-6 text-xl">
+        <li><a href="index.html#services" class="hover:text-teal-500 mobile-link">Services</a></li>
+        <li><a href="fleet.html" class="text-teal-500 font-semibold mobile-link">Fleet</a></li>
+        <li><a href="index.html#how-it-works" class="hover:text-teal-500 mobile-link">How It Works</a></li>
+        <li><a href="about.html" class="hover:text-teal-500 mobile-link">About</a></li>
+        <li><a href="index.html#faq" class="hover:text-teal-500 mobile-link">FAQ</a></li>
+        <li class="w-full text-center mt-4">
+          <span class="text-xs font-semibold tracking-[0.3em] uppercase text-[#C8B283]/70">Private Jets</span>
+          <div class="flex flex-col space-y-4 mt-4">
+            <a href="private-jet-charter.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Charter</a>
+            <a href="empty-legs.html" class="hover:text-[#C8B283] text-lg mobile-link">Empty Leg Flights</a>
+            <a href="private-jet-fleet.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Fleet</a>
+            <a href="private-jet-quote.html" class="hover:text-[#C8B283] text-lg mobile-link">Private Jet Quote</a>
+          </div>
+          <div class="flex flex-col space-y-3 mt-6">
+            <span class="text-xs font-semibold tracking-[0.3em] uppercase text-teal-500">Regional Empty Legs</span>
+            <a href="empty-legs-middle-east.html" class="hover:text-teal-500 text-base mobile-link">Empty Legs Middle East</a>
+            <a href="empty-legs-asia.html" class="hover:text-teal-500 text-base mobile-link">Empty Legs Asia</a>
+          </div>
+        </li>
+        <li><a href="contact.html#contact-form" class="bg-teal-500 text-white px-8 py-4 w-full text-center sm:w-auto mobile-link">Get a Quote</a></li>
+      </ul>
+    </div>
   </header>
 
   <!-- ===== HERO ===== -->
   <section class="relative min-h-screen flex flex-col items-center justify-center pt-40 pb-20 md:pt-48 md:pb-24 overflow-hidden">
     <div class="absolute inset-0 z-0 overflow-hidden">
-      <img src="hero-images/acmi-vs-dry-lease.webp" alt="ACMI vs Dry Lease Aircraft" class="w-full h-full object-cover hero-img-blur" />
+      <img src="hero-images/acmi-vs-dry-lease.webp" alt="Leased passenger aircraft parked at an airport gate" class="w-full h-full object-cover hero-img-blur" />
       <div class="absolute inset-0 hero-bg"></div>
       <div class="absolute inset-0" style="background: linear-gradient(to top, #0a0f1a, rgba(10,15,26,0.4), rgba(10,15,26,0.3));"></div>
     </div>
     <div class="relative z-10 max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 w-full">
       <div class="fade-in">
-        <span class="inline-block bg-teal-500/10 border border-teal-500/30 text-teal-500 px-4 py-1 rounded-full text-xs md:text-sm font-semibold mb-6">Aviation Insights · Airline Finance</span>
+        <span class="inline-block bg-teal-500/10 border border-teal-500/30 text-teal-500 px-4 py-1 rounded-full text-xs md:text-sm font-semibold mb-6">Aviation Insights &middot; ACMI and Leasing</span>
       </div>
       <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-normal leading-tight tracking-tight fade-in text-white">
-        ACMI vs Dry Lease: <span class="gradient-text">Which is Right?</span>
+        ACMI vs Dry Lease: <span class="gradient-text">Which One, and When?</span>
       </h1>
       <div class="flex items-center justify-center text-gray-400 fade-in mt-8">
           <iconify-icon icon="lucide:calendar" class="mr-2 text-teal-500"></iconify-icon>
-          <span>August 2024</span>
-          <span class="mx-3">�?�</span>
+          <span>Updated December 2026</span>
+          <span class="mx-3">&middot;</span>
           <iconify-icon icon="lucide:user" class="mr-2 text-teal-500"></iconify-icon>
-          <span>Skylinks Asia Team</span>
+          <span>Skylinks Asia Charter Desk</span>
       </div>
     </div>
   </section>
@@ -167,76 +350,171 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="space-y-12 text-lg leading-relaxed text-gray-400 fade-in">
 
+        <div class="bg-navy-800 border border-teal-500/30 rounded-xl p-6 md:p-8">
+          <p class="text-sm uppercase tracking-widest text-teal-500 font-semibold mb-3">TL;DR</p>
+          <p class="text-white">An ACMI wet lease rents a fully operated aircraft (aircraft, crew, maintenance and insurance) by the block hour, for weeks or a season. A dry lease rents only the aircraft, for years, and the lessee operates it under its own AOC. ACMI is faster and more flexible; a dry lease costs less per hour over the long term.</p>
+        </div>
         <p>
-          For airline executives and fleet planners, deciding how to add capacity is one of the most critical financial decisions in aviation. Purchasing a $300 million wide-body aircraft outright is rarely the most efficient use of capital. Instead, airlines turn to leasing. However, the aviation industry offers two distinctly different leasing models: the ACMI Wet Lease and the Dry Lease. Choosing between the two dictates not just the financial structure of the deal, but the operational control, regulatory requirements, and speed to market. Understanding the nuances of ACMI vs Dry Lease is essential for optimizing fleet management.
+          Adding capacity is one of the largest financial decisions an operator makes. Buying a new widebody can cost well over USD 100 million, so most capacity is leased. The two main models, the ACMI wet lease and the dry lease, differ in who flies and maintains the aircraft, how it is priced, how fast it can start, and how it is recorded in the accounts. This guide compares them side by side.
         </p>
-
         <div class="border-l-4 border-teal-500 pl-4">
-          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The Dry Lease: Pure Asset Finance</h2>
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The Dry Lease: The Aircraft Only</h2>
         </div>
-        
         <p>
-          A dry lease is essentially a financial arrangement. The lessor (typically a bank, leasing company, or aircraft lessor like AerCap or Air Lease Corp) provides only the physical aircraft. The lessee (the airline) receives the "dry" aircraft and must provide everything else: their own flight crew, cabin crew, maintenance, and insurance.
+          In a dry lease the lessor, usually a leasing company or a bank, supplies only the aircraft. The lessee adds it to its own Air Operator Certificate (AOC) and supplies the flight crew, cabin crew, maintenance and insurance. The aircraft flies under the lessee&rsquo;s brand, flight numbers and operational control.
         </p>
         <p>
-          Crucially, the aircraft must be added to the lessee's own Air Operator Certificate (AOC). The airline operates the aircraft under its own branding, flight numbers, and operational control (dispatch). Dry leases are typically long-term commitments, ranging from 3 to 12 years. The financial structure usually involves fixed monthly payments, akin to a mortgage, allowing the airline to benefit from the aircraft's revenue generation over a long horizon.
+          Dry leases are long commitments, usually several years and often 6 to 12 years for a new aircraft. The lessee pays a fixed monthly rent plus maintenance reserves, which are set aside per flight hour or cycle for heavy checks, engines and landing gear. Before the first revenue flight the lessee must complete the aircraft delivery, registration or AOC changes, crew training on the type, and maintenance programme approval, which can take months.
         </p>
-        <p>
-          <strong class="text-gray-200">When to choose a Dry Lease:</strong> Dry leasing is ideal for established airlines looking for long-term fleet expansion. If an airline has the infrastructure, training programs, and AOC to support a new aircraft type, a dry lease offers the lowest cost per block hour over a multi-year period. It gives the airline total control over the asset and brand experience.
-        </p>
-
-        <div class="border-l-4 border-teal-500 pl-4 pt-8">
-          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The ACMI Wet Lease: Turnkey Operations</h2>
+        <div class="border-l-4 border-teal-500 pl-4">
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The ACMI Wet Lease: A Fully Operated Aircraft</h2>
         </div>
-
         <p>
-          ACMI stands for <strong class="text-gray-200">Aircraft, Crew, Maintenance, and Insurance</strong>. In a wet lease, the lessor provides a fully operational, "turnkey" flight. The lessor supplies the aircraft, the flight deck crew, the cabin crew, handles all maintenance, and carries the hull insurance. The aircraft remains on the lessor's AOC.
+          ACMI stands for Aircraft, Crew, Maintenance and Insurance. In a wet lease the lessor supplies all four, and the aircraft stays on the lessor&rsquo;s AOC and under its operational control. The lessee normally pays for fuel, airport and navigation charges, ground handling and catering, and sells the seats or cargo space under its own flight numbers.
         </p>
         <p>
-          The lessee (airline needing capacity) is essentially renting a fully functioning airline operation. The lessee only pays for the fuel, airport fees, passenger handling, and catering. The financial structure of an ACMI lease is built around "block hours" (the time from gate departure to gate arrival). Lessees commit to a minimum number of block hours per month, guaranteeing revenue for the lessor while providing immediate capacity for the lessee.
+          ACMI is priced per block hour, the time from leaving the gate to arriving at the gate, usually with a guaranteed minimum number of hours per month. Contracts run from a few weeks to a season. A damp lease is a variation in which the lessee supplies its own cabin crew. See our <a href="acmi-costs-explained.html" class="text-teal-500 hover:text-teal-400 underline">ACMI cost guide</a> for indicative block-hour ranges by aircraft type.
         </p>
-        <p>
-          <strong class="text-gray-200">When to choose an ACMI Wet Lease:</strong> ACMI is the weapon of choice for short-term, immediate needs. During seasonal peaks (like the Hajj or summer holidays), sudden AOG (Aircraft on Ground) crises, or when launching a new route before a permanently dry-leased aircraft arrives, ACMI provides instant capacity without the multi-month regulatory delay of adding an aircraft to an AOC.
-        </p>
-
-        <div class="border-l-4 border-teal-500 pl-4 pt-8">
-          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">CapEx vs OpEx: The Financial Reality</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-base border border-navy-700">
+            <thead class="bg-navy-800 text-white"><tr><th class="p-3 border-b border-navy-700"></th><th class="p-3 border-b border-navy-700">ACMI wet lease</th><th class="p-3 border-b border-navy-700">Dry lease</th></tr></thead>
+            <tbody>
+              <tr><td class="p-3 border-b border-navy-800 text-white">Lessor supplies</td><td class="p-3 border-b border-navy-800">Aircraft, crew, maintenance, insurance</td><td class="p-3 border-b border-navy-800">Aircraft only</td></tr>
+              <tr><td class="p-3 border-b border-navy-800 text-white">Whose AOC</td><td class="p-3 border-b border-navy-800">Lessor&rsquo;s</td><td class="p-3 border-b border-navy-800">Lessee&rsquo;s</td></tr>
+              <tr><td class="p-3 border-b border-navy-800 text-white">Pricing</td><td class="p-3 border-b border-navy-800">Per block hour, monthly minimum</td><td class="p-3 border-b border-navy-800">Monthly rent plus maintenance reserves</td></tr>
+              <tr><td class="p-3 border-b border-navy-800 text-white">Typical term</td><td class="p-3 border-b border-navy-800">Weeks to one season</td><td class="p-3 border-b border-navy-800">Several years, often 6 to 12</td></tr>
+              <tr><td class="p-3 border-b border-navy-800 text-white">Time to start</td><td class="p-3 border-b border-navy-800">Days to weeks, subject to approvals</td><td class="p-3 border-b border-navy-800">Usually months</td></tr>
+              <tr><td class="p-3 text-white">Best for</td><td class="p-3">Peaks, AOG cover, route trials</td><td class="p-3">Long-term fleet growth</td></tr>
+            </tbody>
+          </table>
         </div>
-
-        <p>
-          The choice between dry and wet leasing is ultimately a debate between Capital Expenditure (CapEx) and Operating Expenditure (OpEx). 
-        </p>
-        <ul class="space-y-4 pl-4 list-disc marker:text-teal-500">
-          <li><strong class="text-gray-200">Dry Lease (CapEx heavy):</strong> Requires significant upfront capital for legal fees, aircraft inspections, and maintenance reserves. The airline bears the risk of residual value (what the aircraft is worth at the end of the lease). However, the monthly operational costs are much lower, making it highly profitable over 5+ years.</li>
-          <li><strong class="text-gray-200">ACMI Wet Lease (OpEx heavy):</strong> Requires zero capital expenditure. The airline pays purely for the hours flown. It acts as a pure operating expense, keeping the balance sheet light. However, the block-hour rate is significantly higher than the amortized cost of a dry lease, meaning it becomes highly unprofitable if used long-term.</li>
-        </ul>
-
-        <div class="border-l-4 border-teal-500 pl-4 pt-8">
-          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The Decision Matrix</h2>
+        <div class="border-l-4 border-teal-500 pl-4">
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">Cost and Accounting</h2>
         </div>
-
         <p>
-          For a robust fleet plan, most successful airlines utilize a hybrid approach. A baseline of dry-leased and owned aircraft covers the core network, keeping unit costs low. ACMI wet leases act as a shock absorber, flexing up and down to handle unpredictable demand or cover maintenance groundings.
+          Over a long period a dry lease usually costs less per block hour, because the lessee pays for the asset and runs the operation itself. The ACMI rate is higher because it includes crew, maintenance, insurance and the lessor&rsquo;s margin, but it needs little set-up cost and no long commitment. ACMI becomes expensive when it is used for years to cover a permanent gap.
         </p>
         <p>
-          When negotiating either lease type, international aviation law adds another layer of complexity. Bilateral Air Service Agreements (ASAs) dictate which countries' airlines can fly between destinations. If an airline wet-leases an aircraft registered in a country without an ASA with the destination, the flight is illegal. Cabotage laws also prevent a foreign-registered aircraft from carrying domestic passengers. Navigating these regulatory hurdles requires expert charter brokerage.
+          The old split of &ldquo;dry lease on the balance sheet, wet lease off it&rdquo; has changed. Under IFRS 16, in force since 2019, most leases longer than 12 months are recorded on the lessee&rsquo;s balance sheet as a right-of-use asset and a lease liability, which covers typical dry leases. A short ACMI arrangement is often treated as a service contract, because the lessor keeps control of the aircraft. The exact treatment depends on the contract and is a matter for the lessee&rsquo;s auditors.
         </p>
-
-        <div class="border-l-4 border-teal-500 pl-4 pt-8">
-          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">The Skylinks Asia Advantage in Fleet Planning</h2>
+        <div class="border-l-4 border-teal-500 pl-4">
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">Approvals and Traffic Rights</h2>
         </div>
-
         <p>
-          As an independent aircraft charter broker, Skylinks Asia bridges the gap between airlines needing capacity and operators holding spare aircraft. We do not own aircraft; we manage the intelligence. Whether your airline requires a 3-month ACMI wet lease to survive a busy season, or assistance sourcing a long-term dry lease asset from the secondary market, our team acts as your dedicated strategist.
+          A wet-leased aircraft flies on the lessor&rsquo;s AOC, but the lessee&rsquo;s civil aviation authority must still approve the arrangement, and destination states may also need to grant permits. Some regulators limit how long a foreign-registered aircraft may be wet-leased, and cabotage rules restrict carrying domestic passengers on a foreign aircraft. Traffic rights depend on the bilateral air service agreements between the states involved, so these checks come before any contract is signed.
         </p>
+        <div class="border-l-4 border-teal-500 pl-4">
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">Choosing Between Them</h2>
+        </div>
         <p>
-          We handle the negotiation of block-hour rates, secure the necessary foreign operator permits (FOPs), and ensure the lease agreement is fully compliant with local CAA regulations. We ensure zero-blur transparency, helping you choose the exact right leasing model for your operational reality.
+          Many operators use both. A core fleet of owned and dry-leased aircraft keeps unit costs low on the base network, and ACMI capacity covers seasonal peaks such as <a href="acmi-wet-lease-seasonal-demand.html" class="text-teal-500 hover:text-teal-400 underline">Hajj and summer</a>, aircraft out of service for maintenance, and new routes being tested before a long commitment. Where the lessee lacks crews or maintenance capability for a type, ACMI or a damp lease is often the only quick option.
         </p>
+        <div class="border-l-4 border-teal-500 pl-4">
+          <h2 class="text-3xl md:text-4xl font-display tracking-tight text-white mb-6">How Skylinks Asia Helps</h2>
+        </div>
+        <p>
+          Skylinks Asia is an independent broker. We source <a href="acmi-wet-lease.html" class="text-teal-500 hover:text-teal-400 underline">ACMI and wet lease capacity</a> from licensed operators, compare offers on block-hour rate, minimum hours, positioning and crew basing, and help coordinate the permits the arrangement needs. We do not own or operate aircraft. Our broker fee is agreed upfront and shown on the quote, and payment goes directly to the operator or lessor under its contract terms.
+        </p>
+        <section class="pt-4">
+          <h2 class="text-2xl md:text-3xl text-white font-display font-bold mb-8">Frequently Asked Questions</h2>
+          <div class="space-y-4">
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What is the difference between an ACMI wet lease and a dry lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>In a dry lease the lessor supplies only the aircraft, and the lessee adds it to its own Air Operator Certificate and provides crew, maintenance and insurance. In an ACMI wet lease the lessor supplies the aircraft, crew, maintenance and insurance, and the aircraft stays on the lessor&rsquo;s AOC under the lessor&rsquo;s operational control.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What does ACMI stand for?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>ACMI stands for Aircraft, Crew, Maintenance and Insurance. These four items are what the lessor provides and prices into one rate per block hour. Fuel, airport fees, ground handling, navigation charges and catering normally stay with the lessee.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How is each lease priced?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>An ACMI wet lease is priced per block hour, usually with a guaranteed minimum number of hours per month. A dry lease is priced as a fixed monthly rent for the aircraft, plus maintenance reserves paid per flight hour or cycle, and the lessee pays its own crew, maintenance and insurance on top.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How long does each type of lease usually run?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>ACMI wet leases are short: from a few weeks to a season, and rarely more than a year. Dry leases are long commitments, usually several years and often 6 to 12 years for a new aircraft. Some regulators also cap how long a foreign wet-leased aircraft may be used.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">Which costs less per block hour?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Over a long period a dry lease usually costs less per block hour, because the lessee pays only for the asset and runs its own operation. An ACMI rate is higher because it includes crew, maintenance, insurance and the lessor&rsquo;s margin, but it avoids set-up cost and long commitments.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">Do leases appear on the lessee&rsquo;s balance sheet?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Under IFRS 16, most leases longer than 12 months are recorded on the lessee&rsquo;s balance sheet, which applies to typical dry leases. A short ACMI arrangement is often treated as a service contract rather than a lease, because the lessor keeps control of the aircraft. The treatment depends on the contract, so the lessee&rsquo;s auditors decide.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How quickly can an ACMI aircraft start flying?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>An ACMI aircraft can often start within days to a few weeks, because it flies on the lessor&rsquo;s existing AOC. The authorities of the lessee&rsquo;s state, and sometimes of the destination states, still need to approve the wet lease, so the timeline depends on the countries involved.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">What is a damp lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>A damp lease sits between the two. The lessor supplies the aircraft, flight crew, maintenance and insurance, while the lessee supplies its own cabin crew. It is common when a lessee wants its own service standard and brand on board.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">When should a lessee choose ACMI over a dry lease?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>ACMI suits short, urgent or seasonal needs: Hajj and summer peaks, an aircraft on the ground for repairs, testing a new route, or covering the gap until a dry-leased or new aircraft arrives. A dry lease suits long-term fleet growth when the lessee already has the crews, training and maintenance set-up for that type.</p>
+              </div>
+            </div>
+            <div class="faq-item border border-navy-800 rounded-lg overflow-hidden">
+              <button onclick="toggleFaq(this)" class="w-full flex justify-between items-center p-4 md:p-5 text-left hover:bg-navy-800/50 transition-colors">
+                <span class="font-semibold text-white pr-4">How does Skylinks Asia help with ACMI and dry leases?</span>
+                <iconify-icon icon="lucide:chevron-down" class="faq-chevron text-teal-500 text-xl shrink-0"></iconify-icon>
+              </button>
+              <div class="faq-answer px-4 md:px-5 text-gray-400">
+                <p>Skylinks Asia is a broker. We source ACMI and lease capacity from licensed operators and lessors, compare offers, and help with block-hour terms and permits. We do not own or operate aircraft. Our broker fee is agreed upfront and shown on the quote, and payment goes directly to the operator or lessor under its contract terms.</p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <!-- CTA SECTION -->
         <div class="mt-12 bg-navy-800 border border-teal-500/30 rounded-2xl p-8 md:p-12 text-center">
-            <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Need Fleet Planning Assistance?</h3>
-            <p class="text-gray-400 mb-8 max-w-2xl mx-auto text-sm md:text-base">Whether you need a short-term ACMI wet lease or a long-term dry lease, our specialists can source the right aircraft. Contact us today.</p>
+            <h3 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Need ACMI or Lease Capacity?</h3>
+            <p class="text-gray-400 mb-8 max-w-2xl mx-auto text-sm md:text-base">Send us the aircraft type, dates, routes and block hours you need, and we will come back with options from licensed operators.</p>
             <a href="contact.html#contact-form" class="inline-flex items-center justify-center bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-8 rounded-lg transition-colors duration-300 shadow-lg shadow-teal-500/20 text-sm md:text-base">
                 Contact Our Charter Desk
                 <iconify-icon icon="lucide:arrow-right" class="ml-2"></iconify-icon>
@@ -249,11 +527,11 @@
             <div class="grid md:grid-cols-2 gap-6">
                 <a href="acmi-wet-lease-seasonal-demand.html" class="group block bg-navy-800 border border-navy-700 rounded-lg p-6 hover:border-teal-500 transition-all duration-300">
                     <h4 class="text-lg font-display text-white group-hover:text-teal-500 transition-colors mb-2">Why ACMI Wet Leasing Solves Seasonal Demand</h4>
-                    <p class="text-sm text-gray-400">Discover how ACMI provides turnkey capacity exactly when airlines need it for seasonal spikes.</p>
+                    <p class="text-sm text-gray-400">How ACMI capacity covers Hajj, summer and other seasonal peaks.</p>
                 </a>
-                <a href="rise-of-cargo-charter-africa.html" class="group block bg-navy-800 border border-navy-700 rounded-lg p-6 hover:border-teal-500 transition-all duration-300">
-                    <h4 class="text-lg font-display text-white group-hover:text-teal-500 transition-colors mb-2">The Rise of Cargo Charter in Africa</h4>
-                    <p class="text-sm text-gray-400">Exploring the growing demand for on-demand freighter flights across the African continent.</p>
+                <a href="acmi-costs-explained.html" class="group block bg-navy-800 border border-navy-700 rounded-lg p-6 hover:border-teal-500 transition-all duration-300">
+                    <h4 class="text-lg font-display text-white group-hover:text-teal-500 transition-colors mb-2">ACMI Costs Explained</h4>
+                    <p class="text-sm text-gray-400">Indicative block-hour rates by aircraft type and what an ACMI rate does and does not include.</p>
                 </a>
             </div>
         </div>
@@ -265,101 +543,236 @@
   <!-- ===== FOOTER ===== -->
   <footer class="bg-navy-950 border-t border-navy-800 pt-12 md:pt-16 pb-8">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-12 mb-12">
-            <div>
-                <a href="index.html" class="flex items-center gap-3 mb-6">
-                    <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
-                      <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
-                    </div>
-                    <div class="flex flex-col leading-none">
-                        <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
-                        <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
-                    </div>
-                </a>
-                <p class="text-gray-400 text-sm leading-relaxed">Your trusted partner for tailored aviation solutions, charter services, and specialized cargo logistics.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 md:gap-10 mb-12">
+        <div class="md:col-span-2 lg:col-span-1">
+          <a href="index.html" class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 border border-teal-500/50 flex items-center justify-center">
+              <iconify-icon icon="lucide:plane" class="text-teal-500 text-xl"></iconify-icon>
             </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Charter Services</h4>
-                <ul class="space-y-3 text-gray-400 text-sm">
-                    <li><a href="index.html#services" class="hover:text-teal-500 transition-colors">Passenger Charter Flights</a></li>
-                    <li><a href="urgent-cargo.html" class="hover:text-teal-500 transition-colors">Cargo Aircraft Charter</a></li>
-                    <li><a href="acmi-wet-lease.html" class="hover:text-teal-500 transition-colors">ACMI / Wet Lease</a></li>
-                    <li><a href="hajj-umrah.html" class="hover:text-teal-500 transition-colors">Hajj & Umrah Charter</a></li>
-                    <li><a href="humanitarian-cargo.html" class="hover:text-teal-500 transition-colors">Humanitarian Relief Flights</a></li> 
-                    <li><a href="group-corporate.html" class="hover:text-teal-500 transition-colors">Group & Corporate Travel</a></li>
-                    <li><a href="dangerous-goods.html" class="hover:text-teal-500 transition-colors">Dangerous Goods DGR Cargo</a></li>
-                </ul>
+            <div class="flex flex-col leading-none">
+              <span class="text-white font-bold text-lg md:text-xl tracking-wider">SKYLINKS ASIA</span>
+              <span class="text-teal-500 text-[10px] md:text-xs tracking-[0.3em] uppercase">Aviation</span>
             </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Company</h4>
-                <ul class="space-y-3 text-gray-400 text-sm">
-                    <li><a href="about.html" class="hover:text-teal-500 transition-colors">About Us</a></li>
-                    <li><a href="fleet.html" class="hover:text-teal-500 transition-colors">Charter Fleet</a></li>
-                    <li><a href="safety.html" class="hover:text-teal-500 transition-colors">Safety & Compliance</a></li>
-                    <li><a href="blog.html" class="hover:text-teal-500 transition-colors">Aviation Insights</a></li>
-                    <li><a href="terms.html" class="hover:text-teal-500 transition-colors">Terms & Conditions</a></li>
-                    <li><a href="privacy.html" class="hover:text-teal-500 transition-colors">Privacy Policy</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Contact Us</h4>
-                <ul class="space-y-4 text-gray-400 text-sm">
-                    <li class="flex items-start gap-3">
-                        <iconify-icon icon="lucide:map-pin" class="text-teal-500 mt-1 shrink-0 text-lg"></iconify-icon>
-                        <span>1-C Mohammadi Plaza, Jinnah Ave. Islamabad</span>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <iconify-icon icon="lucide:phone" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
-                        <a href="tel:+923097778000" class="hover:text-teal-500 transition">+92 309 777 8000</a>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <iconify-icon icon="lucide:mail" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
-                        <a href="mailto:charter@skylinks.asia" class="hover:text-teal-500 transition">charter@skylinks.asia</a>
-                    </li>
-                    <li class="flex items-center gap-3">
-                        <iconify-icon icon="lucide:message-circle" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
-                        <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="hover:text-teal-500 transition">+92 320 548 7700</a>
-                    </li>
-                </ul>
-            </div>
+          </a>
+          <p class="text-gray-400 text-sm leading-relaxed">Your trusted partner for tailored aviation solutions, charter services, and specialized cargo logistics.</p>
         </div>
-
-        <div class="border-t border-navy-800 pt-6 flex flex-col md:flex-row justify-center items-center gap-4">
-            <p class="text-gray-500 text-sm text-center">© <span id="current-year"></span> Skylinks Asia Aviation. All rights reserved. Aircraft charter brokerage �?" not a direct air carrier.</p>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Charter Services</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="hajj-umrah.html" class="hover:text-teal-500 transition-colors">Passenger &amp; Pilgrim Charter</a></li>
+            <li><a href="urgent-cargo.html" class="hover:text-teal-500 transition-colors">Cargo &amp; Freight Charter</a></li>
+            <li><a href="acmi-wet-lease.html" class="hover:text-teal-500 transition-colors">ACMI / Wet Lease</a></li>
+            <li><a href="oil-gas.html" class="hover:text-teal-500 transition-colors">Oil &amp; Gas Equipment Charter</a></li>
+            <li><a href="humanitarian-cargo.html" class="hover:text-teal-500 transition-colors">Humanitarian Relief Flights</a></li>
+            <li><a href="cold-chain-pharma.html" class="hover:text-teal-500 transition-colors">Pharma &amp; Cold Chain</a></li>
+            <li><a href="dangerous-goods.html" class="hover:text-teal-500 transition-colors">Dangerous Goods (DGR)</a></li>
+            <li><a href="group-corporate.html" class="hover:text-teal-500 transition-colors">Group &amp; Corporate Charter</a></li>
+            <li><a href="repatriation-government.html" class="hover:text-teal-500 transition-colors">Repatriation Flights</a></li>
+            <li><a href="air-ambulance.html" class="hover:text-teal-500 transition-colors">Air Ambulance</a></li>
+          </ul>
         </div>
+        <div>
+          <h4 class="text-[#C8B283] font-semibold mb-4 uppercase text-sm tracking-wider">Private Jets</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="private-jet-charter.html" class="hover:text-[#C8B283] transition-colors">Private Jet Charter</a></li>
+            <li><a href="empty-legs.html" class="hover:text-[#C8B283] transition-colors">Empty Leg Flights</a></li>
+            <li><a href="private-jet-fleet.html" class="hover:text-[#C8B283] transition-colors">Private Jet Fleet</a></li>
+            <li><a href="private-jet-quote.html" class="hover:text-[#C8B283] transition-colors">VIP Jet Quote</a></li>
+          </ul>
+          <div class="mt-6">
+            <span class="text-teal-500 text-xs font-semibold tracking-[0.2em] uppercase block mb-3">Regional Empty Legs</span>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li><a href="empty-legs-middle-east.html" class="hover:text-teal-500 transition-colors">Empty Legs Middle East</a></li>
+              <li><a href="empty-legs-asia.html" class="hover:text-teal-500 transition-colors">Empty Legs Asia</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Company</h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li><a href="about.html" class="hover:text-teal-500 transition-colors">About Us</a></li>
+            <li><a href="fleet.html" class="hover:text-teal-500 transition-colors">Charter Fleet</a></li>
+            <li><a href="safety.html" class="hover:text-teal-500 transition-colors">Safety &amp; Compliance</a></li>
+            <li><a href="blog.html" class="hover:text-teal-500 transition-colors">Aviation Insights</a></li>
+            <li><a href="terms.html" class="hover:text-teal-500 transition-colors">Terms &amp; Conditions</a></li>
+            <li><a href="privacy.html" class="hover:text-teal-500 transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Contact Us</h4>
+          <ul class="space-y-4 text-gray-400 text-sm">
+            <li class="flex items-start gap-3">
+              <iconify-icon icon="lucide:map-pin" class="text-teal-500 mt-1 shrink-0 text-lg"></iconify-icon>
+              <span>1-C Mohammadi Plaza, Jinnah Ave. Islamabad</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:phone" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="tel:+923097778000" class="hover:text-teal-500 transition">+92 309 777 8000</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:mail" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="mailto:charter@skylinks.asia" class="hover:text-teal-500 transition">charter@skylinks.asia</a>
+            </li>
+            <li class="flex items-center gap-3">
+              <iconify-icon icon="lucide:message-circle" class="text-teal-500 shrink-0 text-lg"></iconify-icon>
+              <a href="https://wa.me/923205487700" target="_blank" rel="noopener noreferrer" class="hover:text-teal-500 transition">+92 320 548 7700</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-navy-800 pt-6 flex flex-col md:flex-row justify-center items-center gap-4">
+        <p class="text-gray-500 text-sm text-center">&copy; <span id="current-year"></span> Skylinks Asia Aviation. All rights reserved. Aircraft charter brokerage &mdash; not a direct air carrier.</p>
+      </div>
     </div>
   </footer>
 
-  <!-- ===== JAVASCRIPT ===== -->
+  <div id="wa-widget" class="fixed bottom-24 right-6 z-[100] hidden">
+    <div class="bg-navy-800 border border-teal-500/30 rounded-lg shadow-2xl w-80 max-w-[calc(100vw-3rem)] overflow-hidden">
+      <div class="bg-teal-500 text-white p-4 flex justify-between items-center">
+        <div>
+          <h3 class="font-bold text-lg">Chat with us</h3>
+          <p class="text-xs opacity-90">Typically replies instantly</p>
+        </div>
+        <button id="wa-close" class="text-white hover:text-gray-200 transition-colors" aria-label="Close chat">
+          <iconify-icon icon="lucide:x" class="text-xl"></iconify-icon>
+        </button>
+      </div>
+      <div class="p-4 bg-navy-900">
+        <p class="text-gray-400 text-sm mb-4">Hello! &#128075; How can we help you with your charter requirements today?</p>
+        <textarea id="wa-message" rows="3" class="w-full bg-navy-800 border border-navy-700 text-sm text-white p-2 rounded mb-3 focus:outline-none focus:border-teal-500" placeholder="Type your message..."></textarea>
+        <a id="wa-send" href="https://wa.me/923205487700?text=Hello%2C%20I%20would%20like%20to%20get%20a%20quote." target="_blank" rel="noopener noreferrer" class="w-full bg-teal-500 hover:bg-teal-600 text-white text-center font-semibold py-2 rounded transition-colors flex items-center justify-center gap-2">
+          <iconify-icon icon="mdi:whatsapp"></iconify-icon> Send Message
+        </a>
+      </div>
+    </div>
+  </div>
+  <button id="wa-toggle" class="fixed bottom-6 right-6 z-[101] bg-teal-500 text-white w-16 h-16 rounded-full shadow-lg flex items-center justify-center hover:bg-teal-600 transition-transform hover:scale-110" aria-label="Open chat">
+    <iconify-icon icon="mdi:whatsapp" class="text-3xl"></iconify-icon>
+  </button>
+
   <script>
+    // ===== Mobile Menu =====
     const menuToggle = document.getElementById('menu-toggle');
     const mobileMenu = document.getElementById('mobile-menu');
     let isMenuOpen = false;
-
+    function closeMenu() {
+      isMenuOpen = false;
+      mobileMenu.classList.add('translate-x-full');
+      mobileMenu.classList.remove('translate-x-0');
+      document.body.style.overflow = '';
+    }
     menuToggle.addEventListener('click', () => {
-        isMenuOpen = !isMenuOpen;
-        if (isMenuOpen) {
-            mobileMenu.classList.remove('translate-x-full');
-            mobileMenu.classList.add('translate-x-0');
-            document.body.style.overflow = 'hidden';
-        } else {
-            mobileMenu.classList.add('translate-x-full');
-            mobileMenu.classList.remove('translate-x-0');
-            document.body.style.overflow = '';
-        }
+      isMenuOpen = !isMenuOpen;
+      if (isMenuOpen) {
+        mobileMenu.classList.remove('translate-x-full');
+        mobileMenu.classList.add('translate-x-0');
+        document.body.style.overflow = 'hidden';
+      } else { closeMenu(); }
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => { closeMenu(); });
     });
 
+    // ===== IntersectionObserver for .fade-in =====
     const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); }
+      });
     }, { threshold: 0.1 });
-
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-    document.getElementById('current-year').textContent = new Date().getFullYear();
+    // ===== Dynamic Year =====
+    const yearEl = document.getElementById('current-year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // ===== WhatsApp Widget =====
+    const waWidget = document.getElementById('wa-widget');
+    const waToggle = document.getElementById('wa-toggle');
+    const waClose = document.getElementById('wa-close');
+    const waMessage = document.getElementById('wa-message');
+    const waSend = document.getElementById('wa-send');
+    if (waToggle) {
+      waToggle.addEventListener('click', () => {
+        waWidget.classList.toggle('hidden');
+        waToggle.classList.toggle('hidden');
+      });
+      waClose.addEventListener('click', () => {
+        waWidget.classList.add('hidden');
+        waToggle.classList.remove('hidden');
+      });
+      waMessage.addEventListener('input', () => {
+        const msg = encodeURIComponent(waMessage.value || 'Hello, I would like to get a quote.');
+        waSend.href = 'https://wa.me/923205487700?text=' + msg;
+      });
+    }
+
+    // ===== Query-String Auto-Fill =====
+    (function prefillFromQuery() {
+      const params = new URLSearchParams(window.location.search);
+      const map = {
+        'departure':   'input[name="departure"]',
+        'destination': 'input[name="destination"]',
+        'flightDate':  'input[name="flightDate"]',
+        'aircraft':    'input[name="aircraftPref"]',
+        'pax':         'input[name="paxCount"]'
+      };
+      Object.keys(map).forEach(key => {
+        const val = params.get(key);
+        if (!val) return;
+        const field = document.querySelector(map[key]);
+        if (!field) return;
+        let decoded = decodeURIComponent(val);
+        if (key === 'pax' && !/pax/i.test(decoded)) decoded = decoded + ' Pax';
+        field.value = decoded;
+      });
+    })();
+
+    // ===== FAQ Toggle =====
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      if (!item) return;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    // ===== Fleet Filter =====
+    function filterFleet(type, color) {
+      const cards = document.querySelectorAll('.fleet-card');
+      if (!cards.length) return;
+      const accent = (color === 'gold') ? 'gold' : 'teal';
+      const accentClasses = [
+        'border-teal-500', 'text-teal-500', 'bg-teal-500/10',
+        'border-gold-500', 'text-gold-500', 'bg-gold-500/10',
+        'border-[#C8B283]', 'text-[#C8B283]', 'bg-[#C8B283]/10'
+      ];
+      const tabs = document.querySelectorAll('.fleet-tab');
+      tabs.forEach(tab => {
+        accentClasses.forEach(c => tab.classList.remove(c));
+        if (tab.dataset.filter === type) {
+          tab.classList.add(
+            'border-' + accent + '-500',
+            'text-' + accent + '-500',
+            'bg-' + accent + '-500/10'
+          );
+          tab.classList.remove('border-white/10', 'text-gray-400');
+        } else {
+          tab.classList.add('border-white/10', 'text-gray-400');
+        }
+      });
+      cards.forEach(card => {
+        if (type === 'all' || card.dataset.type === type) {
+          card.style.display = '';
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(10px)';
+          requestAnimationFrame(() => {
+            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          });
+        } else { card.style.display = 'none'; }
+      });
+    }
   </script>
 </body>
 </html>

@@ -144,7 +144,8 @@
     "empty-leg-asia-guide.html",
     "empty-legs.html",
     "empty-legs-zurich-ski-season.html",
-    "empty-legs-london-guide.html"
+    "empty-legs-london-guide.html",
+    "private-jet-charter-maldives.html"
    ]
   },
   "empty-leg-flights-explained.html": {
@@ -306,7 +307,8 @@
     "business-aviation-safety-ratings.html",
     "private-jet-charter.html",
     "private-jet-contact.html",
-    "private-jet-charter-turkey.html"
+    "private-jet-charter-turkey.html",
+    "private-jet-charter-maldives.html"
    ]
   },
   "private-jet-charter-pakistan.html": {
@@ -600,6 +602,15 @@
    "links": [
     "empty-leg-flights-dubai-europe.html",
     "empty-legs-zurich-ski-season.html",
+    "empty-leg-flights-explained.html",
+    "empty-leg-alerts.html",
+    "private-jet-charter-maldives.html"
+   ]
+  },
+  "private-jet-charter-maldives.html": {
+   "links": [
+    "empty-legs-london-guide.html",
+    "empty-leg-flights-dubai-europe.html",
     "empty-leg-flights-explained.html",
     "empty-leg-alerts.html"
    ]
