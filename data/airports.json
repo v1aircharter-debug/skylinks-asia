@@ -2506,5 +2506,89 @@
  "HNL": {
   "city": "Honolulu",
   "country": "United States"
+ },
+ "OPIS": {
+  "city": "Islamabad",
+  "country": "Pakistan"
+ },
+ "ISB": {
+  "city": "Islamabad",
+  "country": "Pakistan"
+ },
+ "ZBYN": {
+  "city": "Taiyuan",
+  "country": "China"
+ },
+ "TYN": {
+  "city": "Taiyuan",
+  "country": "China"
+ },
+ "RCMQ": {
+  "city": "Taichung",
+  "country": "Taiwan"
+ },
+ "RMQ": {
+  "city": "Taichung",
+  "country": "Taiwan"
+ },
+ "ZMCK": {
+  "city": "Ulaanbaatar",
+  "country": "Mongolia"
+ },
+ "UBN": {
+  "city": "Ulaanbaatar",
+  "country": "Mongolia"
+ },
+ "NZCH": {
+  "city": "Christchurch",
+  "country": "New Zealand"
+ },
+ "CHC": {
+  "city": "Christchurch",
+  "country": "New Zealand"
+ },
+ "YMML": {
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ "MEL": {
+  "city": "Melbourne",
+  "country": "Australia"
+ },
+ "LIME": {
+  "city": "Milan",
+  "country": "Italy"
+ },
+ "BGY": {
+  "city": "Milan",
+  "country": "Italy"
+ },
+ "LTCG": {
+  "city": "Trabzon",
+  "country": "Türkiye"
+ },
+ "OLKA": {
+  "city": "Tripoli, Lebanon",
+  "country": "Lebanon"
+ },
+ "KYE": {
+  "city": "Tripoli, Lebanon",
+  "country": "Lebanon"
+ },
+ "HDAM": {
+  "city": "Djibouti",
+  "country": "Djibouti"
+ },
+ "JIB": {
+  "city": "Djibouti",
+  "country": "Djibouti"
+ },
+ "LEGE": {
+  "city": "Girona",
+  "country": "Spain"
+ },
+ "GRO": {
+  "city": "Girona",
+  "country": "Spain"
  }
 }
