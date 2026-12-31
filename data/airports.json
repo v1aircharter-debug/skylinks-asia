@@ -2590,5 +2590,13 @@
  "GRO": {
   "city": "Girona",
   "country": "Spain"
+ },
+ "DAAS": {
+  "city": "Setif",
+  "country": "Algeria"
+ },
+ "QSF": {
+  "city": "Setif",
+  "country": "Algeria"
  }
 }
