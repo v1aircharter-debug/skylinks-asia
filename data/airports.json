@@ -2598,5 +2598,17 @@
  "QSF": {
   "city": "Setif",
   "country": "Algeria"
+ },
+ "VTSB": {
+  "city": "Surat Thani",
+  "country": "Thailand"
+ },
+ "URT": {
+  "city": "Surat Thani",
+  "country": "Thailand"
+ },
+ "SAI": {
+  "city": "Siem Reap",
+  "country": "Cambodia"
  }
 }
